@@ -1,0 +1,38 @@
+{
+  "none": {
+    "rmse_mean_na": 1.914,
+    "rmse_min_pana": 1.976,
+    "bias_min_pana": 1.97,
+    "rmse_c67": 0.593,
+    "bias_c67": 0.57,
+    "rmse_r_pana": 0.0463,
+    "rmse_ar1": 0.0257
+  },
+  "all_sd05": {
+    "rmse_mean_na": 0.787,
+    "rmse_min_pana": 0.602,
+    "bias_min_pana": 0.588,
+    "rmse_c67": 0.873,
+    "bias_c67": -0.86,
+    "rmse_r_pana": 0.1,
+    "rmse_ar1": 0.0137
+  },
+  "all_irv10": {
+    "rmse_mean_na": 0.562,
+    "rmse_min_pana": 1.162,
+    "bias_min_pana": -1.14,
+    "rmse_c67": 2.432,
+    "bias_c67": -2.414,
+    "rmse_r_pana": 0.1374,
+    "rmse_ar1": 0.0107
+  },
+  "uni_na0": {
+    "rmse_mean_na": 3.86,
+    "rmse_min_pana": 3.614,
+    "bias_min_pana": 3.603,
+    "rmse_c67": 0.499,
+    "bias_c67": -0.472,
+    "rmse_r_pana": 0.0322,
+    "rmse_ar1": 0.0344
+  }
+}

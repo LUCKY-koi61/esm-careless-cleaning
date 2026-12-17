@@ -1,0 +1,284 @@
+{
+  "n_cohorts_part_a": 12,
+  "total_n_part_a": 2493,
+  "total_obs_part_a": 126947,
+  "part_a_medians": [
+    {
+      "na_share": 33.3,
+      "config": "33_pa_heavy_2x4",
+      "med_mode60_del": 7.76,
+      "med_mode60_d_na": 0.18,
+      "med_mode60_d_min": 0.44000000000000006,
+      "med_sd05_del": 2.885,
+      "med_sd05_d_na": -0.11,
+      "med_irv10_del": 6.074999999999999,
+      "med_irv10_d_na": -0.43999999999999995,
+      "med_sd0_del": 0.69,
+      "med_sd0_d_na": 0.015
+    },
+    {
+      "na_share": 50.0,
+      "config": "50_balanced_4x4",
+      "med_mode60_del": 9.059999999999999,
+      "med_mode60_d_na": 0.495,
+      "med_mode60_d_min": 0.38,
+      "med_sd05_del": 1.7149999999999999,
+      "med_sd05_d_na": -0.04,
+      "med_irv10_del": 5.275,
+      "med_irv10_d_na": -0.19,
+      "med_sd0_del": 0.475,
+      "med_sd0_d_na": 0.02
+    },
+    {
+      "na_share": 60.0,
+      "config": "60_na_heavy_3x2",
+      "med_mode60_del": 32.81,
+      "med_mode60_d_na": 4.225,
+      "med_mode60_d_min": 3.55,
+      "med_sd05_del": 3.6050000000000004,
+      "med_sd05_d_na": -0.08,
+      "med_irv10_del": 7.16,
+      "med_irv10_d_na": -0.195,
+      "med_sd0_del": 1.01,
+      "med_sd0_d_na": 0.095
+    },
+    {
+      "na_share": 66.7,
+      "config": "67_na_heavy_4x2",
+      "med_mode60_del": 24.345,
+      "med_mode60_d_na": 3.89,
+      "med_mode60_d_min": 3.3200000000000003,
+      "med_sd05_del": 2.905,
+      "med_sd05_d_na": -0.05,
+      "med_irv10_del": 5.59,
+      "med_irv10_d_na": -0.09,
+      "med_sd0_del": 0.79,
+      "med_sd0_d_na": 0.085
+    },
+    {
+      "na_share": 100.0,
+      "config": "100_unipolar_4x0",
+      "med_mode60_del": 39.61,
+      "med_mode60_d_na": 6.885,
+      "med_mode60_d_min": 5.49,
+      "med_sd05_del": 41.67,
+      "med_sd05_d_na": 6.859999999999999,
+      "med_irv10_del": 52.35,
+      "med_irv10_d_na": 8.71,
+      "med_sd0_del": 19.8,
+      "med_sd0_d_na": 3.5599999999999996
+    }
+  ],
+  "part_b_rct": [
+    {
+      "trial": "Geschwind (Post-tx, fixed 3-NA outcome)",
+      "battery": "50% balanced (2 NA + 2 PA; avg 3 NA pairs)",
+      "rule": "mode60",
+      "del_t_pct": 8.7,
+      "del_c_pct": 11.4,
+      "delta_t": -1.05,
+      "delta_c": -0.96,
+      "delta_tau": -0.08
+    },
+    {
+      "trial": "Geschwind (Post-tx, fixed 3-NA outcome)",
+      "battery": "50% balanced (2 NA + 2 PA; avg 3 NA pairs)",
+      "rule": "sd0",
+      "del_t_pct": 1.0,
+      "del_c_pct": 1.4,
+      "delta_t": -0.12,
+      "delta_c": -0.05,
+      "delta_tau": -0.07
+    },
+    {
+      "trial": "Geschwind (Post-tx, fixed 3-NA outcome)",
+      "battery": "50% balanced (2 NA + 2 PA; avg 3 NA pairs)",
+      "rule": "irv10",
+      "del_t_pct": 5.1,
+      "del_c_pct": 8.1,
+      "delta_t": -0.68,
+      "delta_c": -1.02,
+      "delta_tau": 0.34
+    },
+    {
+      "trial": "Geschwind (Post-tx, fixed 3-NA outcome)",
+      "battery": "60% NA-heavy (3 NA + 2 PA; openESM archive)",
+      "rule": "mode60",
+      "del_t_pct": 58.4,
+      "del_c_pct": 47.1,
+      "delta_t": 8.39,
+      "delta_c": 6.38,
+      "delta_tau": 2.01
+    },
+    {
+      "trial": "Geschwind (Post-tx, fixed 3-NA outcome)",
+      "battery": "60% NA-heavy (3 NA + 2 PA; openESM archive)",
+      "rule": "sd0",
+      "del_t_pct": 0.3,
+      "del_c_pct": 0.8,
+      "delta_t": -0.03,
+      "delta_c": 0.01,
+      "delta_tau": -0.04
+    },
+    {
+      "trial": "Geschwind (Post-tx, fixed 3-NA outcome)",
+      "battery": "60% NA-heavy (3 NA + 2 PA; openESM archive)",
+      "rule": "irv10",
+      "del_t_pct": 2.6,
+      "del_c_pct": 4.7,
+      "delta_t": -0.25,
+      "delta_c": -0.55,
+      "delta_tau": 0.3
+    },
+    {
+      "trial": "Geschwind (Post-tx, fixed 3-NA outcome)",
+      "battery": "75% NA-heavy (3 NA + 1 PA; excl. Relaxed)",
+      "rule": "mode60",
+      "del_t_pct": 50.8,
+      "del_c_pct": 37.2,
+      "delta_t": 9.42,
+      "delta_c": 7.22,
+      "delta_tau": 2.21
+    },
+    {
+      "trial": "Geschwind (Post-tx, fixed 3-NA outcome)",
+      "battery": "75% NA-heavy (3 NA + 1 PA; excl. Relaxed)",
+      "rule": "sd0",
+      "del_t_pct": 1.0,
+      "del_c_pct": 2.1,
+      "delta_t": -0.0,
+      "delta_c": 0.12,
+      "delta_tau": -0.12
+    },
+    {
+      "trial": "Geschwind (Post-tx, fixed 3-NA outcome)",
+      "battery": "75% NA-heavy (3 NA + 1 PA; excl. Relaxed)",
+      "rule": "irv10",
+      "del_t_pct": 5.2,
+      "del_c_pct": 8.5,
+      "delta_t": -0.33,
+      "delta_c": -0.53,
+      "delta_tau": 0.21
+    },
+    {
+      "trial": "Geschwind (Post-tx, fixed 3-NA outcome)",
+      "battery": "100% unipolar (3 NA + 0 PA; NA-only)",
+      "rule": "mode60",
+      "del_t_pct": 86.5,
+      "del_c_pct": 77.0,
+      "delta_t": 21.23,
+      "delta_c": 13.94,
+      "delta_tau": 7.29
+    },
+    {
+      "trial": "Geschwind (Post-tx, fixed 3-NA outcome)",
+      "battery": "100% unipolar (3 NA + 0 PA; NA-only)",
+      "rule": "sd0",
+      "del_t_pct": 46.5,
+      "del_c_pct": 31.5,
+      "delta_t": 9.58,
+      "delta_c": 7.16,
+      "delta_tau": 2.42
+    },
+    {
+      "trial": "Geschwind (Post-tx, fixed 3-NA outcome)",
+      "battery": "100% unipolar (3 NA + 0 PA; NA-only)",
+      "rule": "irv10",
+      "del_t_pct": 71.4,
+      "del_c_pct": 57.1,
+      "delta_t": 16.26,
+      "delta_c": 11.08,
+      "delta_tau": 5.18
+    },
+    {
+      "trial": "Rowland (40-day, fixed 4-NA outcome)",
+      "battery": "50% balanced (4 NA + 4 PA; full Rowland)",
+      "rule": "mode60",
+      "del_t_pct": 0.6,
+      "del_c_pct": 3.6,
+      "delta_t": 0.02,
+      "delta_c": 0.46,
+      "delta_tau": -0.44
+    },
+    {
+      "trial": "Rowland (40-day, fixed 4-NA outcome)",
+      "battery": "50% balanced (4 NA + 4 PA; full Rowland)",
+      "rule": "sd0",
+      "del_t_pct": 0.0,
+      "del_c_pct": 0.0,
+      "delta_t": 0.0,
+      "delta_c": 0.0,
+      "delta_tau": 0.0
+    },
+    {
+      "trial": "Rowland (40-day, fixed 4-NA outcome)",
+      "battery": "50% balanced (4 NA + 4 PA; full Rowland)",
+      "rule": "irv10",
+      "del_t_pct": 4.2,
+      "del_c_pct": 2.7,
+      "delta_t": -0.43,
+      "delta_c": -0.0,
+      "delta_tau": -0.43
+    },
+    {
+      "trial": "Rowland (40-day, fixed 4-NA outcome)",
+      "battery": "60% NA-heavy (3 NA + 2 PA; avg subsets)",
+      "rule": "mode60",
+      "del_t_pct": 13.1,
+      "del_c_pct": 18.2,
+      "delta_t": 2.15,
+      "delta_c": 2.59,
+      "delta_tau": -0.44
+    },
+    {
+      "trial": "Rowland (40-day, fixed 4-NA outcome)",
+      "battery": "60% NA-heavy (3 NA + 2 PA; avg subsets)",
+      "rule": "sd0",
+      "del_t_pct": 0.0,
+      "del_c_pct": 0.1,
+      "delta_t": 0.0,
+      "delta_c": 0.0,
+      "delta_tau": -0.0
+    },
+    {
+      "trial": "Rowland (40-day, fixed 4-NA outcome)",
+      "battery": "60% NA-heavy (3 NA + 2 PA; avg subsets)",
+      "rule": "irv10",
+      "del_t_pct": 6.6,
+      "del_c_pct": 4.8,
+      "delta_t": -0.52,
+      "delta_c": -0.07,
+      "delta_tau": -0.45
+    },
+    {
+      "trial": "Rowland (40-day, fixed 4-NA outcome)",
+      "battery": "100% unipolar (4 NA + 0 PA; NA-only)",
+      "rule": "mode60",
+      "del_t_pct": 21.4,
+      "del_c_pct": 24.9,
+      "delta_t": 4.04,
+      "delta_c": 3.87,
+      "delta_tau": 0.17
+    },
+    {
+      "trial": "Rowland (40-day, fixed 4-NA outcome)",
+      "battery": "100% unipolar (4 NA + 0 PA; NA-only)",
+      "rule": "sd0",
+      "del_t_pct": 8.5,
+      "del_c_pct": 11.2,
+      "delta_t": 1.6,
+      "delta_c": 1.78,
+      "delta_tau": -0.18
+    },
+    {
+      "trial": "Rowland (40-day, fixed 4-NA outcome)",
+      "battery": "100% unipolar (4 NA + 0 PA; NA-only)",
+      "rule": "irv10",
+      "del_t_pct": 59.8,
+      "del_c_pct": 63.8,
+      "delta_t": 12.1,
+      "delta_c": 12.51,
+      "delta_tau": -0.41
+    }
+  ]
+}

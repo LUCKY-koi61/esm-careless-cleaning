@@ -1,0 +1,72 @@
+{
+  "n_regimes": 36,
+  "total_cohorts": 1080,
+  "irv10_opposing_count": 32,
+  "irv10_opposing_pct": 88.9,
+  "irv10_mean_ratio_median": 0.293,
+  "irv10_rwp_ratio_median": 1.678,
+  "irv10_rwp_ratio_range": [
+    0.295,
+    7.338
+  ],
+  "sd0_opposing_count": 31,
+  "sd0_opposing_pct": 86.1,
+  "uni_mirror_opposing_count": 20,
+  "uni_mirror_opposing_pct": 55.6,
+  "by_cr_profile": [
+    {
+      "cr_profile": "mixed5",
+      "irv_opp": 11,
+      "irv_mean_med": 0.2585,
+      "irv_rwp_med": 2.4989999999999997,
+      "sd0_opp": 11,
+      "uni_mir": 5
+    },
+    {
+      "cr_profile": "random_dom",
+      "irv_opp": 12,
+      "irv_mean_med": 0.474,
+      "irv_rwp_med": 1.35,
+      "sd0_opp": 12,
+      "uni_mir": 9
+    },
+    {
+      "cr_profile": "straight_dom",
+      "irv_opp": 9,
+      "irv_mean_med": 0.152,
+      "irv_rwp_med": 1.6135000000000002,
+      "sd0_opp": 8,
+      "uni_mir": 6
+    }
+  ],
+  "non_opposing_irv_regimes": [
+    {
+      "cr_profile": "mixed5",
+      "rho_pn": -0.8,
+      "p_mix": 0.05,
+      "irv_mean_ratio": 0.3,
+      "irv_rwp_ratio": 0.626
+    },
+    {
+      "cr_profile": "straight_dom",
+      "rho_pn": -0.5,
+      "p_mix": 0.05,
+      "irv_mean_ratio": 0.044,
+      "irv_rwp_ratio": 0.421
+    },
+    {
+      "cr_profile": "straight_dom",
+      "rho_pn": -0.8,
+      "p_mix": 0.05,
+      "irv_mean_ratio": 0.046,
+      "irv_rwp_ratio": 0.295
+    },
+    {
+      "cr_profile": "straight_dom",
+      "rho_pn": -0.8,
+      "p_mix": 0.1,
+      "irv_mean_ratio": 0.125,
+      "irv_rwp_ratio": 0.683
+    }
+  ]
+}
