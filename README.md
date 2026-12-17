@@ -1,77 +1,65 @@
-# esm-careless-cleaning
+# ESM Careless-Responding Screening Audit & Reproduction Package
 
-Analysis code, simulation benchmarks, empirical audit outputs, and companion Python diagnostic toolkit for:
+Companion code, standalone sensitivity toolkit, saved intermediate outputs, and reproducible figure pipeline for:
 
-> **When Data Cleaning Can Remove Genuine Emotional States: Consequences for Affect Dynamics and Intervention Estimates in Experience-Sampling Research**
-
-## Overview
-
-Data quality in experience-sampling methodology (ESM) is construct- and estimand-dependent: the same careless-responding (C/IER) screen can improve one psychological estimate while systematically distorting another. This repository contains all scripts, summary results, and diagnostic utilities supporting the three studies in the manuscript:
-
-1. **Study 1 (Empirical Scope, Affective Profile, Completion Time, and Fixed-*K* Battery Control):** Codebook-audited analysis across 24 public ESM datasets (23/27 eligible multi-valence openESM archives plus Fried et al., 2022; *N* = 6,323; 302,693 prompts), 20-cohort REML–HKSJ positive-affect elevation meta-analysis, 7-cohort completion-time non-inferiority and TOST equivalence tests, and matched-cohort fixed-total-item (*K* ∈ {4, 5, 6, 8}) battery-composition control experiments.
-2. **Study 2 (Construct- and Estimand-Specific Mixed-Emotion Dissociation):** Multi-estimand simulations separating within-person PA–NA correlation from direct mixed-emotion co-activation (`MIN(PA, NA)` intensity and simultaneous high-PA/high-NA prevalence; Larsen et al., 2017) on 1–5 Likert and 0–100 VAS scales, a 36-regime parameter-robustness grid (1,080 cohorts), and empirical validation across 23 real multi-valence cohorts.
-3. **Study 3 (Randomized Intervention Sensitivity and Auxiliary Partial Identification):** 1,200 simulated randomized trials across six cross-arm asymmetry regimes, multi-estimand reanalyses of Geschwind et al. (2011) and Rowland & Wenzel (2020), a 2,000-replication pointwise cluster-bootstrap coverage audit, and standalone Python partial-identification diagnostics (`tools/esm_careless_audit.py`).
+> **When Careless-Responding Screens Distort Psychological Estimates: The Roles of Item Composition and Estimands in Experience Sampling**
 
 ## Repository Structure
 
-```text
+```
 esm-careless-cleaning/
 ├── tools/
-│   └── esm_careless_audit.py          # Standalone partial-identification & breakdown-frontier toolkit
+│   └── esm_careless_audit.py       # Standalone CLI & Python library (Eqs. 1–6, Theorem S1, 4-cell DiD)
 ├── scripts/
-│   ├── run_v8_1_unified_audit.py      # 24-dataset scale audit, REML-HKSJ meta, 7-study RT & 23-cohort mixed emotions
-│   ├── run_v8_4_fixed_k_battery.py    # Matched-cohort fixed-K (K=4,5,6,8) battery-composition control experiment
-│   ├── run_v8_3_battery_sensitivity.py# Within-RCT fixed-outcome battery sweeps (Geschwind & Rowland)
-│   ├── run_v8_mixed_emotion_sim.py    # Study 2 direct mixed-emotion simulations (1-5 Likert)
-│   ├── run_v8_2_vas_sd05_sim.py       # Study 2 published All-item SD <= .05 benchmark (0-100 VAS)
-│   ├── run_v8_4_sim_robustness_36.py  # 36-regime parameter-robustness grid (1,080 cohorts)
-│   ├── run_v7_locked.py               # Rowland multi-estimand analysis & 5-policy benchmark
-│   ├── run_v7_1_contrast_validation.py# Study 3 two-arm contrast simulations & empirical frontiers
-│   ├── run_v7_2_rigorous_verification.py # Four-cell DiD Eq. (S5), 2,000-rep coverage & asymmetry tests
-│   └── build_v8_*.py                  # Publication figure generation scripts
-├── results/                           # Machine-readable JSON & CSV tables backing all manuscript tables and figures
-├── figures/                           # Main Figures 1-5 and Supplementary Figures S1-S4 (300 DPI PNG)
-├── requirements.txt
+│   ├── run_v8_7_p0_audit.py        # P0-1 strict RT vs. sensitivity, P0-2 RCT retention & common subset, P0-4 grid/optimizer audit
+│   ├── run_v8_7_p1_enhancements.py # P1-1 fixed-K paired increments, P1-2 2D Mode sensitivity, P1-3 36-regime MC CIs, P1-4 Alt DGMs, temporal adjacency
+│   ├── run_v8_1_unified_audit.py   # 24-dataset scale audit, 23 multi-valence corpus, REML-HKSJ PA lift
+│   ├── run_v8_3_battery_sensitivity.py
+│   ├── run_v8_4_fixed_k_battery.py
+│   ├── run_v8_4_sim_robustness_36.py
+│   ├── run_v8_mixed_emotion_sim.py
+│   ├── run_v8_2_vas_sd05_sim.py
+│   ├── run_v3_simulations.py       # Core Study 2 DGP & person-weighted estimand evaluator
+│   ├── run_v7_locked.py            # Locked Geschwind & Rowland RCT benchmark
+│   ├── run_v7_1_contrast_validation.py
+│   ├── run_v7_2_rigorous_verification.py
+│   └── build_v8_7_all_figures.py   # Generates all 5 main figures (300-DPI PNG + vector PDF) from results/
+├── config/
+│   ├── selected_datasets.json      # Exact openESM item mappings
+│   └── data_manifest_24.csv        # Complete 24-dataset provenance, scale bounds, and public archive links
+├── results/                        # Pre-computed deterministic CSV/JSON artifacts for offline verification & plotting
+├── figures/                        # Generated main figures (Figure_1..5 PNG + PDF)
+├── reproduce_all.py                # Unified entry point (--mode audit | --mode full)
+├── requirements.txt                # Exact tested dependency versions (Python 3.12.2)
 └── LICENSE
 ```
 
-## Quick Start
+## Quick Start (Offline Verification in Any Clean Environment)
 
-Install Python dependencies (Python 3.10+):
-
+1. Install pinned dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-Run the automated unit-test suite for `esm_careless_audit.py` (verifies Main Equations 1–6, Supplementary Equations S2–S5, three-case Theorem S1 feasibility across five regimes, discrete tie-splitting, and four-cell DiD bounds):
-
+2. Run the unified offline audit (runs standalone toolkit self-tests, checks syntax across all scripts, re-verifies fixed-K paired increments, regenerates all 5 main figures from saved artifacts, and reconciles 22 locked manuscript headline numbers):
 ```bash
-python3 tools/esm_careless_audit.py --self-test
+python reproduce_all.py --mode audit
 ```
 
-### Example Usage of `esm_careless_audit.py`
+## Full End-to-End Raw-Data Reproduction
 
-```python
-import numpy as np
-from tools import esm_careless_audit as eca
+All 24 empirical datasets are publicly available third-party archives hosted on **openESM** (`https://openesmdata.org`) and **OSF** (see `config/data_manifest_24.csv` for dataset IDs, item lists, verified scale bounds, and public repositories). Because these third-party datasets carry independent licenses, raw participant-level data files are not redistributed inside this repository.
 
-# Single-arm prompt-weighted NA scores (0-100 scale) and observed shift Delta
-y = np.array([0.0, 0.0, 12.5, 25.0, 37.5, 50.0])
-delta = 6.0
-pi_range = eca.breakdown_point_range(float(y.mean()), delta)
-pi_sharp = eca.breakdown_point_sharp(y, delta)
-
-# Two-arm empirical compatibility ceiling and bounded asymmetry frontier
-yt = np.array([0.0, 0.0, 10.0, 20.0, 30.0])
-yc = np.array([0.0, 15.0, 25.0, 35.0, 45.0])
-pi_feas = eca.max_feasible_nondiff_pi(yt, yc)
-pi_front = eca.contrast_breakdown_frontier(yt, yc, delta_tau=5.0, delta_pi=0.02, delta_mu=10.0, sharp=True)
+After downloading the openESM TSV folders to `<OPENESM_DIR>` and the 10 OSF archives to `<OSF_DIR>`, run:
+```bash
+python reproduce_all.py --mode full --openesm-dir <OPENESM_DIR> --osf-dir <OSF_DIR>
 ```
 
-## Public Data Sources
+## Standalone Toolkit Usage
 
-All 24 empirical datasets are publicly available from the [openESM database](https://openesmdata.org/) (Siepe et al., 2026) and original author OSF archives. Complete dataset-level scale bounds, coding audits, and provenance notes are recorded in `results/v8_1_scale_audit_24.csv`.
+Run the self-test suite (verifying Eqs. 1–6, Theorem S1 five-regime feasibility including zero-shift boundary, exact tie-splitting quantile integrals, and four-cell DiD bounds):
+```bash
+python tools/esm_careless_audit.py --self-test
+```
 
-## License
-
-Released under the MIT License (see `LICENSE`).
+Note on numerical implementation: in `contrast_breakdown_frontier()`, the inner optimization over careless-arm means $(\mu_{C,T}, \mu_{C,C})$ at each fixed $(\pi_T, \pi_C)$ is evaluated analytically via closed-form breakpoints (Eq. S3), while the outer search over the bounded asymmetry strip $|\pi_T - \pi_C| \le \delta_\pi$ uses a finite deterministic grid (`n_grid = 41` by default). Grid-refinement (`n_grid` up to 1,001) and independent continuous constrained optimization (`scipy.optimize.differential_evolution`) confirm maximum discrepancies $\le 0.0001$ percentage points on the Geschwind trial (`results/v8_7_p0_4_grid_and_optimizer_audit.csv`).

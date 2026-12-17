@@ -1,0 +1,28 @@
+trial,window,rule,n_ctrl,n_tx,n_total,obs_ctrl,obs_tx,obs_total,del_ctrl_pct,del_tx_pct
+Geschwind (2011),Full Archive (Base+Post),Unscreened,66,63,129,6046,5584,11630,0.0,0.0
+Geschwind (2011),Full Archive (Base+Post),All-item SD <= .05,66,63,129,6014,5565,11579,0.53,0.34
+Geschwind (2011),Full Archive (Base+Post),All-item IRV <= .10,66,63,129,5847,5424,11271,3.29,2.87
+Geschwind (2011),Full Archive (Base+Post),Mode >= 60% (3/5),66,63,129,3411,2714,6125,43.58,51.4
+Geschwind (2011),Full Archive (Base+Post),Mode > 60% (4/5),66,63,129,5829,5366,11195,3.59,3.9
+Geschwind (2011),Full Archive (Base+Post),NA SD = 0,66,63,129,4373,3490,7863,27.67,37.5
+Geschwind (2011),Full Archive (Base+Post),NA IRV <= .15,66,63,129,2900,2147,5047,52.03,61.55
+Geschwind (2011),Baseline (Period 0),Unscreened,66,63,129,3125,2965,6090,0.0,0.0
+Geschwind (2011),Baseline (Period 0),All-item SD <= .05,66,63,129,3117,2953,6070,0.26,0.4
+Geschwind (2011),Baseline (Period 0),All-item IRV <= .10,66,63,129,3064,2874,5938,1.95,3.07
+Geschwind (2011),Baseline (Period 0),Mode >= 60% (3/5),66,63,129,1867,1624,3491,40.26,45.23
+Geschwind (2011),Baseline (Period 0),Mode > 60% (4/5),66,63,129,3036,2852,5888,2.85,3.81
+Geschwind (2011),Baseline (Period 0),NA SD = 0,66,63,129,2371,2090,4461,24.13,29.51
+Geschwind (2011),Baseline (Period 0),NA IRV <= .15,66,63,129,1648,1397,3045,47.26,52.88
+Geschwind (2011),Post-Treatment (Period 1),Unscreened,62,57,119,2921,2619,5540,0.0,0.0
+Geschwind (2011),Post-Treatment (Period 1),All-item SD <= .05,62,57,119,2897,2612,5509,0.82,0.27
+Geschwind (2011),Post-Treatment (Period 1),All-item IRV <= .10,62,57,119,2783,2550,5333,4.72,2.63
+Geschwind (2011),Post-Treatment (Period 1),Mode >= 60% (3/5),61,57,118,1544,1090,2634,47.14,58.38
+Geschwind (2011),Post-Treatment (Period 1),Mode > 60% (4/5),62,57,119,2793,2514,5307,4.38,4.01
+Geschwind (2011),Post-Treatment (Period 1),NA SD = 0,62,57,119,2002,1400,3402,31.46,46.54
+Geschwind (2011),Post-Treatment (Period 1),NA IRV <= .15,61,55,116,1252,750,2002,57.14,71.36
+Rowland (2020),40-Day Study Window,Unscreened,64,61,125,11110,10460,21570,0.0,0.0
+Rowland (2020),40-Day Study Window,All-item SD <= .05,64,61,125,10907,10334,21241,1.83,1.2
+Rowland (2020),40-Day Study Window,All-item IRV <= .10,64,61,125,10805,10017,20822,2.75,4.24
+Rowland (2020),40-Day Study Window,Mode >= 60% (5/8),64,61,125,10707,10402,21109,3.63,0.55
+Rowland (2020),40-Day Study Window,NA SD = 0,64,61,125,9868,9571,19439,11.18,8.5
+Rowland (2020),40-Day Study Window,NA IRV <= .15,64,61,125,2778,2935,5713,75.0,71.94

@@ -16,11 +16,11 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, "/tmp/openesm_study")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from run_v3_simulations import eval_person_estimands
 from run_v8_mixed_emotion_sim import eval_mixed_constructs
 
-OUT = Path("/tmp/openesm_study/results_v8_4")
+OUT = Path(__file__).resolve().parent.parent / "results"
 OUT.mkdir(parents=True, exist_ok=True)
 
 

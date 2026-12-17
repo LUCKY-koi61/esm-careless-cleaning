@@ -1,0 +1,30 @@
+{
+  "n_beeps": 3943,
+  "pct_zero_sd_q1_q10": 25.919350748161296,
+  "pct_floor_q1_q10": 25.74182094851636,
+  "floor_share_q1_q10": 99.31506849315068,
+  "pct_low_irv_q1_q10": 61.14633527770733,
+  "median_dur_normal_sec": 0.1,
+  "median_dur_floor_sec": 0.1,
+  "mann_whitney_p": 0.2606084712776483,
+  "criterion_validity": {
+    "Full (no deletion)": {
+      "n": 76,
+      "mean_na_pct": 13.531413139356884,
+      "r_base_dass": 0.3064559565223121,
+      "r_post_dass": 0.5646932043561884
+    },
+    "Naive NA zero-SD drop": {
+      "n": 76,
+      "mean_na_pct": 16.49321002062672,
+      "r_base_dass": 0.2913321918404163,
+      "r_post_dass": 0.5654220488714292
+    },
+    "Naive NA low-IRV drop (SD<=.60)": {
+      "n": 63,
+      "mean_na_pct": 24.33760884373543,
+      "r_base_dass": 0.20484277367082152,
+      "r_post_dass": 0.36566775475544405
+    }
+  }
+}

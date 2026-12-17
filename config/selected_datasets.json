@@ -1,0 +1,770 @@
+[
+  {
+    "id": "0071",
+    "author": "Scharbert",
+    "year": 2023,
+    "n_p": 2855,
+    "n_tp": 140,
+    "n_days": "28",
+    "n_beeps": "5",
+    "zenodo_doi": "10.5281/zenodo.17348583",
+    "cross_sec": "yes",
+    "participants": "adults",
+    "na_items": [
+      "angry",
+      "anxious",
+      "sad"
+    ],
+    "pa_items": [
+      "happy",
+      "excited",
+      "relaxed"
+    ],
+    "na_coding": "6",
+    "pa_coding": "6"
+  },
+  {
+    "id": "0057",
+    "author": "Ryvkina",
+    "year": 2023,
+    "n_p": 2272,
+    "n_tp": 84,
+    "n_days": "14",
+    "n_beeps": "6",
+    "zenodo_doi": "10.5281/zenodo.17361657",
+    "cross_sec": "yes",
+    "participants": "general population",
+    "na_items": [
+      "int_angry",
+      "int_envious",
+      "int_resentful",
+      "int_ashamed",
+      "int_anxious",
+      "int_sad",
+      "int_lonely",
+      "overwhelmed",
+      "bored",
+      "occup_angry",
+      "occup_ashamed",
+      "occup_anxious",
+      "occup_sad",
+      "occup_lonely"
+    ],
+    "pa_items": [
+      "int_proud",
+      "int_enthusiastic",
+      "int_relaxed",
+      "pleasant",
+      "occup_proud",
+      "occup_enthusiastic",
+      "occup_relaxed"
+    ],
+    "na_coding": "How did you feel immediately after the interaction? Angry\n1 = Does not apply at all\n6 = Applies completely",
+    "pa_coding": "How did you feel immediately after the interaction? Proud\n1 = Does not apply at all\n6 = Applies completely"
+  },
+  {
+    "id": "0044",
+    "author": "Mostajabi",
+    "year": 2024,
+    "n_p": 396,
+    "n_tp": 42,
+    "n_days": "7",
+    "n_beeps": "6",
+    "zenodo_doi": "10.5281/zenodo.17386028",
+    "cross_sec": "yes",
+    "participants": "college students",
+    "na_items": [
+      "ashamed",
+      "nervous",
+      "hostile",
+      "sad",
+      "angry"
+    ],
+    "pa_items": [
+      "happy",
+      "proud",
+      "content",
+      "excited",
+      "relaxed"
+    ],
+    "na_coding": "How ashamed do you feel right now?\n0 = Not at all\n100 = Extremely",
+    "pa_coding": "How happy do you feel right now?\n0 = Not at all\n100 = Extremely"
+  },
+  {
+    "id": "0058",
+    "author": "Gainey",
+    "year": 2023,
+    "n_p": 356,
+    "n_tp": 42,
+    "n_days": "7",
+    "n_beeps": "6",
+    "zenodo_doi": "10.5281/zenodo.17348369",
+    "cross_sec": "yes",
+    "participants": "adults, oversampled for people in treatm",
+    "na_items": [
+      "irritable",
+      "upset",
+      "afraid_anxious",
+      "sad",
+      "depressed"
+    ],
+    "pa_items": [
+      "active",
+      "interested",
+      "excited"
+    ],
+    "na_coding": "5",
+    "pa_coding": "5"
+  },
+  {
+    "id": "0042",
+    "author": "Mostajabi",
+    "year": 2024,
+    "n_p": 342,
+    "n_tp": 70,
+    "n_days": "10",
+    "n_beeps": "7",
+    "zenodo_doi": "10.5281/zenodo.17347765",
+    "cross_sec": "yes",
+    "participants": "community participants (excluding underg",
+    "na_items": [
+      "ashamed",
+      "nervous",
+      "hostile",
+      "sad",
+      "angry"
+    ],
+    "pa_items": [
+      "happy",
+      "proud",
+      "confident",
+      "excited",
+      "relaxed"
+    ],
+    "na_coding": "How ashamed do you feel right now?\n0 = Not at all\n100 = Extremely",
+    "pa_coding": "How happy do you feel right now?\n0 = Not at all\n100 = Extremely"
+  },
+  {
+    "id": "0043",
+    "author": "Mostajabi",
+    "year": 2024,
+    "n_p": 330,
+    "n_tp": 50,
+    "n_days": "10",
+    "n_beeps": "5",
+    "zenodo_doi": "10.5281/zenodo.17348182",
+    "cross_sec": "yes",
+    "participants": "college students",
+    "na_items": [
+      "ashamed",
+      "nervous",
+      "hostile",
+      "sad",
+      "angry"
+    ],
+    "pa_items": [
+      "happy",
+      "proud",
+      "confident",
+      "excited",
+      "relaxed"
+    ],
+    "na_coding": "How ashamed do you feel right now?\n0 = Not at all\n100 = Extremely",
+    "pa_coding": "How happy do you feel right now?\n0 = Not at all\n100 = Extremely"
+  },
+  {
+    "id": "0056",
+    "author": "Ryvkina",
+    "year": 2023,
+    "n_p": 327,
+    "n_tp": 84,
+    "n_days": "14",
+    "n_beeps": "6",
+    "zenodo_doi": "10.5281/zenodo.17386600",
+    "cross_sec": "yes",
+    "participants": "mostly college students",
+    "na_items": [
+      "int_angry",
+      "int_envious",
+      "int_resentful",
+      "int_ashamed",
+      "int_anxious",
+      "int_sad",
+      "overwhelmed",
+      "bored",
+      "occup_angry",
+      "occup_ashamed",
+      "occup_anxious",
+      "occup_sad"
+    ],
+    "pa_items": [
+      "int_proud",
+      "int_enthusiastic",
+      "int_relaxed",
+      "pleasant",
+      "occup_proud",
+      "occup_enthusiastic",
+      "occup_relaxed"
+    ],
+    "na_coding": "How did you feel immediately after the interaction? Angry\n1 = Does not apply at all\n6 = Applies completely",
+    "pa_coding": "How did you feel immediately after the interaction? Proud\n1 = Does not apply at all\n6 = Applies completely"
+  },
+  {
+    "id": "0062",
+    "author": "Neubauer",
+    "year": 2024,
+    "n_p": 322,
+    "n_tp": 84,
+    "n_days": "14",
+    "n_beeps": "6",
+    "zenodo_doi": "10.5281/zenodo.17347974",
+    "cross_sec": "yes",
+    "participants": "undergraduate students",
+    "na_items": [
+      "afraid",
+      "sad",
+      "exhausted",
+      "worried",
+      "angry"
+    ],
+    "pa_items": [
+      "happy",
+      "balanced",
+      "cheerful",
+      "lively",
+      "relaxed"
+    ],
+    "na_coding": "Right now, I feel afraid.\n1= not at all  \n7= very",
+    "pa_coding": "Right now, I feel happy.\n1= not at all  \n7= very"
+  },
+  {
+    "id": "0064",
+    "author": "Wright",
+    "year": 2017,
+    "n_p": 245,
+    "n_tp": 344,
+    "n_days": "21",
+    "n_beeps": "event-contingent",
+    "zenodo_doi": "10.5281/zenodo.17348495",
+    "cross_sec": "yes",
+    "participants": "outpatients screened for personality\npat",
+    "na_items": [
+      "afraid",
+      "ashamed",
+      "distressed",
+      "guilty",
+      "hostile",
+      "irritable",
+      "jittery",
+      "nervous",
+      "scared",
+      "upset",
+      "frightened",
+      "angry",
+      "disgusted",
+      "sad",
+      "blue",
+      "downhearted",
+      "lonely"
+    ],
+    "pa_items": [
+      "active",
+      "alert",
+      "attentive",
+      "determined",
+      "enthusiastic",
+      "excited",
+      "inspired",
+      "interested",
+      "proud"
+    ],
+    "na_coding": "Rating of momentary emotions: Afraid\n1 = very slightly or not at all\n5 = extremely\nTaken from PANAS-X",
+    "pa_coding": "Rating of momentary emotions: Active\n1 = very slightly or not at all\n5 = extremely\nTaken from PANAS-X"
+  },
+  {
+    "id": "0060",
+    "author": "Beck",
+    "year": 2022,
+    "n_p": 199,
+    "n_tp": 109,
+    "n_days": "43",
+    "n_beeps": "4",
+    "zenodo_doi": "10.5281/zenodo.17361673",
+    "cross_sec": "yes",
+    "participants": "students",
+    "na_items": [
+      "sad",
+      "worries",
+      "depressed",
+      "tense",
+      "guilty",
+      "angry",
+      "afraid"
+    ],
+    "pa_items": [
+      "relaxed",
+      "enthusiastic",
+      "energetic",
+      "attentive",
+      "content",
+      "happy",
+      "proud",
+      "excited"
+    ],
+    "na_coding": "Often felt sad.\nLikert scale 1 to 5; 1 = Disagree strongly, 3 = Neutral; no opinion 5 = Agree strongly",
+    "pa_coding": "Was relaxed, handled stress well.\nLikert scale 1 to 5; 1 = Disagree strongly, 3 = Neutral; no opinion 5 = Agree strongly"
+  },
+  {
+    "id": "0032",
+    "author": "Grommisch",
+    "year": 2020,
+    "n_p": 179,
+    "n_tp": 189,
+    "n_days": "21",
+    "n_beeps": "9",
+    "zenodo_doi": "10.5281/zenodo.17347621",
+    "cross_sec": "yes",
+    "participants": "adults",
+    "na_items": [
+      "sad",
+      "stressed",
+      "angry"
+    ],
+    "pa_items": [
+      "happy",
+      "relaxed",
+      "confident"
+    ],
+    "na_coding": "Feeling sad at moment of prompt\n0 = not at all\n100 = very much",
+    "pa_coding": "Feeling happy at moment of prompt\n0 = not at all\n100 = very much"
+  },
+  {
+    "id": "0063",
+    "author": "van Woerkom",
+    "year": 2022,
+    "n_p": 173,
+    "n_tp": 50,
+    "n_days": "5",
+    "n_beeps": "10",
+    "zenodo_doi": "10.5281/zenodo.17361708",
+    "cross_sec": "yes",
+    "participants": "Dutch working adults",
+    "na_items": [
+      "insecure",
+      "anxious",
+      "down",
+      "tired"
+    ],
+    "pa_items": [
+      "cheerful",
+      "satisfied",
+      "happy",
+      "energetic",
+      "inspired"
+    ],
+    "na_coding": "I feel insecure\n1 = Not at all\n7 = Very much\nPANAS",
+    "pa_coding": "I feel cheerful\n1 = Not at all\n7 = Very much\nPANAS"
+  },
+  {
+    "id": "0053",
+    "author": "Stevens",
+    "year": 2020,
+    "n_p": 133,
+    "n_tp": 42,
+    "n_days": "7",
+    "n_beeps": "6",
+    "zenodo_doi": "10.5281/zenodo.17347854",
+    "cross_sec": "yes",
+    "participants": "undergraduate students",
+    "na_items": [
+      "anxious",
+      "guilty",
+      "depressed"
+    ],
+    "pa_items": [
+      "confident",
+      "happy",
+      "inspired"
+    ],
+    "na_coding": "How anxious are you right now?\nState negative affect\n0 = not at all\n100 = extremely",
+    "pa_coding": "How confident are you right now?\nState positive affect\n0 = not at all\n100 = extremely"
+  },
+  {
+    "id": "0010",
+    "author": "Geschwind",
+    "year": 2013,
+    "n_p": 130,
+    "n_tp": 200,
+    "n_days": "20",
+    "n_beeps": "10",
+    "zenodo_doi": "10.5281/zenodo.17347473",
+    "cross_sec": "yes",
+    "participants": "individuals with residual depressive sym",
+    "na_items": [
+      "worried",
+      "fearful",
+      "sad"
+    ],
+    "pa_items": [
+      "cheerful",
+      "pleasantness",
+      "relaxed"
+    ],
+    "na_coding": "Worried (1 - 7)",
+    "pa_coding": "I feel cheerful (1 - 7)"
+  },
+  {
+    "id": "0006",
+    "author": "Rowland",
+    "year": 2020,
+    "n_p": 125,
+    "n_tp": 240,
+    "n_days": "40",
+    "n_beeps": "6",
+    "zenodo_doi": "10.5281/zenodo.17347351",
+    "cross_sec": "yes",
+    "participants": "undergraduate students",
+    "na_items": [
+      "angry",
+      "anxious",
+      "depressed",
+      "sad"
+    ],
+    "pa_items": [
+      "happy",
+      "excited",
+      "relaxed",
+      "satisfied"
+    ],
+    "na_coding": "0 (not at all) to 100 (very much)",
+    "pa_coding": "0 (not at all) to 100 (very much)"
+  },
+  {
+    "id": "0003",
+    "author": "Hawks",
+    "year": 2023,
+    "n_p": 122,
+    "n_tp": 30,
+    "n_days": "10",
+    "n_beeps": "3",
+    "zenodo_doi": "10.5281/zenodo.17347389",
+    "cross_sec": "unclear",
+    "participants": "adults",
+    "na_items": [
+      "nervous",
+      "afraid",
+      "distressed",
+      "scared",
+      "upset",
+      "depressed",
+      "worried",
+      "hopeless",
+      "irritated"
+    ],
+    "pa_items": [
+      "enthusiastic",
+      "excited",
+      "alert",
+      "determined",
+      "inspired"
+    ],
+    "na_coding": "Indicate to what extent you felt this way right\nbefore you started this survey.\n\n1 = very slightly or not at all\n2 = a little\n3 = moderately\n4 = quite a bit\n5 = extremely",
+    "pa_coding": "Indicate to what extent you felt this way right\nbefore you started this survey.\n\n1 = very slightly or not at all\n2 = a little\n3 = moderately\n4 = quite a bit\n5 = extremely"
+  },
+  {
+    "id": "0045",
+    "author": "Kullar",
+    "year": 2023,
+    "n_p": 105,
+    "n_tp": 70,
+    "n_days": "14",
+    "n_beeps": "5",
+    "zenodo_doi": "10.5281/zenodo.17347798",
+    "cross_sec": "yes",
+    "participants": "participants with and without mood disor",
+    "na_items": [
+      "angry",
+      "irritated",
+      "nervous",
+      "sad",
+      "stressed"
+    ],
+    "pa_items": [
+      "enthusiastic",
+      "happy",
+      "pleased",
+      "relaxed"
+    ],
+    "na_coding": "Wording unclear, but rating of present intensity of emotion\n1 = not at all\n7 = extremely",
+    "pa_coding": "Wording unclear, but rating of present intensity of emotion\n1 = not at all\n7 = extremely"
+  },
+  {
+    "id": "0012",
+    "author": "Dejonckheere",
+    "year": 2019,
+    "n_p": 100,
+    "n_tp": 98,
+    "n_days": "14",
+    "n_beeps": "7",
+    "zenodo_doi": "10.5281/zenodo.17347569",
+    "cross_sec": "yes",
+    "participants": "community sample",
+    "na_items": [
+      "sad",
+      "angry",
+      "stressed"
+    ],
+    "pa_items": [
+      "happy",
+      "relaxed"
+    ],
+    "na_coding": "How sad do you feel at the moment?\n0 = not at all\n100 = very much",
+    "pa_coding": "How happy do you feel at the moment?\n0 = not at all\n100 = very much"
+  },
+  {
+    "id": "0031",
+    "author": "Koval",
+    "year": 2013,
+    "n_p": 100,
+    "n_tp": 70,
+    "n_days": "7",
+    "n_beeps": "10",
+    "zenodo_doi": "10.5281/zenodo.17347968",
+    "cross_sec": "yes",
+    "participants": "undergraduate students",
+    "na_items": [
+      "sad",
+      "angry",
+      "stressed"
+    ],
+    "pa_items": [
+      "happy",
+      "relaxed"
+    ],
+    "na_coding": "Felt sad\n0 = not at all\n100 = very much",
+    "pa_coding": "Felt happy\n0 = not at all\n100 = very much"
+  },
+  {
+    "id": "0011",
+    "author": "Kuppens",
+    "year": 2016,
+    "n_p": 95,
+    "n_tp": 70,
+    "n_days": "7",
+    "n_beeps": "10",
+    "zenodo_doi": "10.5281/zenodo.17347412",
+    "cross_sec": "yes",
+    "participants": "undergraduate students",
+    "na_items": [
+      "angry",
+      "depressed",
+      "sad",
+      "anxious"
+    ],
+    "pa_items": [
+      "relaxed",
+      "happy"
+    ],
+    "na_coding": "1 = not at all\n100 = very",
+    "pa_coding": "1 = not at all\n100 = very"
+  },
+  {
+    "id": "0070",
+    "author": "van Halem",
+    "year": 2020,
+    "n_p": 82,
+    "n_tp": 69,
+    "n_days": "5",
+    "n_beeps": "partially event-contingent",
+    "zenodo_doi": "10.5281/zenodo.17348032",
+    "cross_sec": "yes",
+    "participants": "first-year psychology students in Tilbur",
+    "na_items": [
+      "irritable",
+      "irritated",
+      "bored",
+      "nervous",
+      "sad",
+      "angry",
+      "gloomy",
+      "insecure",
+      "fearful",
+      "worried",
+      "stressed"
+    ],
+    "pa_items": [
+      "pleasant",
+      "enthusiastic",
+      "relaxed",
+      "satisfied",
+      "energetic",
+      "calm",
+      "cheerful",
+      "happy"
+    ],
+    "na_coding": "101",
+    "pa_coding": "101"
+  },
+  {
+    "id": "0059",
+    "author": "Blanke",
+    "year": 2020,
+    "n_p": 70,
+    "n_tp": 54,
+    "n_days": "9",
+    "n_beeps": "6",
+    "zenodo_doi": "10.5281/zenodo.17347911",
+    "cross_sec": "no",
+    "participants": "students",
+    "na_items": [
+      "downhearted",
+      "distressed",
+      "nervous"
+    ],
+    "pa_items": [
+      "happy",
+      "content",
+      "relaxed"
+    ],
+    "na_coding": "How did you feel since waking up/ since the last beep? Please indicate how well the following affective items describe your feelings during this time.\nDownhearted?\n0 = Does not apply at all\n6 = Applies strongly",
+    "pa_coding": "How did you feel since waking up/ since the last beep? Please indicate how well the following affective items describe your feelings during this time.\nHappy?\n0 = Does not apply at all\n6 = Applies strongly"
+  },
+  {
+    "id": "0037",
+    "author": "Fisher",
+    "year": 2019,
+    "n_p": 52,
+    "n_tp": 128,
+    "n_days": "34",
+    "n_beeps": "4",
+    "zenodo_doi": "10.5281/zenodo.17348069",
+    "cross_sec": "no",
+    "participants": "regular smokers",
+    "na_items": [
+      "angry",
+      "restless",
+      "down",
+      "bored",
+      "stressed",
+      "irritable",
+      "nervous",
+      "tired",
+      "frustrated"
+    ],
+    "pa_items": [
+      "calm",
+      "happy",
+      "enthusiastic",
+      "comfortable"
+    ],
+    "na_coding": "I feel angry\n0 = not at all\n100 = as much as possible",
+    "pa_coding": "I feel calm\n0 = not at all\n100 = as much as possible"
+  },
+  {
+    "id": "0033",
+    "author": "Fisher",
+    "year": 2017,
+    "n_p": 40,
+    "n_tp": 212,
+    "n_days": "55",
+    "n_beeps": "4",
+    "zenodo_doi": "10.5281/zenodo.17348038",
+    "cross_sec": "no",
+    "participants": "participants with a diagnosis of MDD and",
+    "na_items": [
+      "irritable",
+      "restless",
+      "worried",
+      "guilty",
+      "afraid",
+      "angry",
+      "hopeless",
+      "down"
+    ],
+    "pa_items": [
+      "energetic",
+      "enthusiastic",
+      "content"
+    ],
+    "na_coding": "To what degree have you felt irritable?\n0 = none at all\n100 = as much as possible",
+    "pa_coding": "To what degree have you felt energetic?\n0 = none at all\n100 = as much as possible"
+  },
+  {
+    "id": "0035",
+    "author": "Soyster",
+    "year": 2022,
+    "n_p": 33,
+    "n_tp": 129,
+    "n_days": "15",
+    "n_beeps": "8",
+    "zenodo_doi": "10.5281/zenodo.17347645",
+    "cross_sec": "no",
+    "participants": "adult alcohol consumers",
+    "na_items": [
+      "stressed",
+      "depressed",
+      "angry"
+    ],
+    "pa_items": [
+      "comfortable",
+      "calm",
+      "enthusiastic",
+      "happy"
+    ],
+    "na_coding": "I feel stressed\n0 = not at all\n100 = as much as possible",
+    "pa_coding": "I feel comfortable in my current location\n0 = not at all\n100 = as much as possible"
+  },
+  {
+    "id": "0014",
+    "author": "Habets",
+    "year": 2020,
+    "n_p": 20,
+    "n_tp": 98,
+    "n_days": "14",
+    "n_beeps": "7",
+    "zenodo_doi": "10.5281/zenodo.17347440",
+    "cross_sec": "no",
+    "participants": "patients with Parkinson disease",
+    "na_items": [
+      "down",
+      "frightened",
+      "tense",
+      "tired"
+    ],
+    "pa_items": [
+      "well",
+      "cheerful",
+      "relaxed"
+    ],
+    "na_coding": "I feel down\n1 = not at all\n7 = very",
+    "pa_coding": "I feel well\n1 = not at all\n7 = very"
+  },
+  {
+    "id": "0034",
+    "author": "Reeves",
+    "year": 2020,
+    "n_p": 20,
+    "n_tp": 168,
+    "n_days": "43",
+    "n_beeps": "4",
+    "zenodo_doi": "10.5281/zenodo.17348019",
+    "cross_sec": "no",
+    "participants": "participants with PTSD",
+    "na_items": [
+      "afraid",
+      "angry",
+      "guilty",
+      "ashamed",
+      "upset",
+      "fatigued"
+    ],
+    "pa_items": [
+      "felt_enthusiastic",
+      "happy",
+      "content",
+      "calm"
+    ],
+    "na_coding": "Felt afraid\n0 = not at all\n100 = as much as possible",
+    "pa_coding": "Felt enthusiastic\n0 = not at all\n100 = as much as possible"
+  }
+]

@@ -238,9 +238,14 @@ def _worst_btau_over_strip(
     delta_tau: float,
     sharp: bool = True,
     upper: float = 100.0,
-    n_grid: int = 21,
+    n_grid: int = 41,
 ) -> float:
-    """Worst-case B_{tau,0} over 0 <= pi_T, pi_C <= pi_cap with |pi_T - pi_C| <= delta_pi."""
+    """
+    Worst-case B_{tau,0} over 0 <= pi_T, pi_C <= pi_cap with |pi_T - pi_C| <= delta_pi.
+    Inner optimization over (mu_{C,T}, mu_{C,C}) at each fixed (pi_T, pi_C) is exact via
+    closed-form breakpoint evaluation (Eq. S3); outer optimization over the bounded strip
+    (when 0 < delta_pi < pi_cap or delta_mu < upper) uses a finite deterministic grid (n_grid).
+    """
     if delta_tau > 0.0:
         eval_fn = lambda pt, pc: _min_btau_fixed_pi(arm_t, arm_c, pt, pc, delta_mu, sharp, upper)
     else:
@@ -315,6 +320,7 @@ def contrast_breakdown_frontier(
     sharp: bool = True,
     upper: float = 100.0,
     tol: float = 1e-5,
+    n_grid: int = 41,
 ) -> float:
     """
     Eqs. (5b)-(5d) / Main Eqs. (5)-(6): Unified two-arm contrast breakdown frontier pi*_tau(delta_pi, delta_mu).
@@ -348,7 +354,7 @@ def contrast_breakdown_frontier(
     target = -delta_tau / 2.0
 
     def harm_holds(cap: float) -> bool:
-        w = _worst_btau_over_strip(arm_t, arm_c, cap, delta_pi, delta_mu, delta_tau, sharp=sharp, upper=upper)
+        w = _worst_btau_over_strip(arm_t, arm_c, cap, delta_pi, delta_mu, delta_tau, sharp=sharp, upper=upper, n_grid=n_grid)
         if not np.isfinite(w):
             return True
         return (w > target) if delta_tau > 0.0 else (w < target)
@@ -461,6 +467,7 @@ def min_differential_pi_at_ceiling(
     sharp: bool = True,
     upper: float = 100.0,
     tol: float = 1e-5,
+    n_grid: int = 41,
 ) -> float:
     """
     Minimum cross-arm contamination asymmetry delta_pi* = |pi_T - pi_C| required to overturn
@@ -472,7 +479,7 @@ def min_differential_pi_at_ceiling(
     target = -delta_tau / 2.0
 
     def harm_holds(dpi: float) -> bool:
-        w = _worst_btau_over_strip(arm_t, arm_c, pi_max, dpi, delta_mu, delta_tau, sharp=sharp, upper=upper)
+        w = _worst_btau_over_strip(arm_t, arm_c, pi_max, dpi, delta_mu, delta_tau, sharp=sharp, upper=upper, n_grid=n_grid)
         if not np.isfinite(w):
             return True
         return (w > target) if delta_tau > 0.0 else (w < target)

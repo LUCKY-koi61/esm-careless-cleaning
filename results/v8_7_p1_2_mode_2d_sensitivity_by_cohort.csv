@@ -1,0 +1,686 @@
+K,k_na,k_pa,na_share_pct,rule,req_matches,triggers_floor,id,author,del_pct,d_na
+4,2,2,50.0,Mode >= 50%,2,True,0003,Hawks,96.46,12.38
+4,2,2,50.0,Mode >= 60%,3,False,0003,Hawks,42.69,2.27
+4,2,2,50.0,Mode > 60%,3,False,0003,Hawks,42.69,2.27
+4,2,2,50.0,Mode >= 70%,3,False,0003,Hawks,42.69,2.27
+4,2,2,50.0,Mode >= 80%,4,False,0003,Hawks,16.17,1.38
+4,2,2,50.0,Mode >= 50%,2,True,0006,Rowland,30.53,2.97
+4,2,2,50.0,Mode >= 60%,3,False,0006,Rowland,2.09,0.18
+4,2,2,50.0,Mode > 60%,3,False,0006,Rowland,2.09,0.18
+4,2,2,50.0,Mode >= 70%,3,False,0006,Rowland,2.09,0.18
+4,2,2,50.0,Mode >= 80%,4,False,0006,Rowland,0.06,0.0
+4,2,2,50.0,Mode >= 50%,2,True,0034,Reeves,24.2,1.61
+4,2,2,50.0,Mode >= 60%,3,False,0034,Reeves,3.32,0.26
+4,2,2,50.0,Mode > 60%,3,False,0034,Reeves,3.32,0.26
+4,2,2,50.0,Mode >= 70%,3,False,0034,Reeves,3.32,0.26
+4,2,2,50.0,Mode >= 80%,4,False,0034,Reeves,1.0,0.02
+4,2,2,50.0,Mode >= 50%,2,True,0037,Fisher,21.63,0.76
+4,2,2,50.0,Mode >= 60%,3,False,0037,Fisher,2.89,-0.07
+4,2,2,50.0,Mode > 60%,3,False,0037,Fisher,2.89,-0.07
+4,2,2,50.0,Mode >= 70%,3,False,0037,Fisher,2.89,-0.07
+4,2,2,50.0,Mode >= 80%,4,False,0037,Fisher,0.8,-0.08
+4,2,2,50.0,Mode >= 50%,2,True,0042,Mostajabi (S1),49.79,5.89
+4,2,2,50.0,Mode >= 60%,3,False,0042,Mostajabi (S1),10.25,0.86
+4,2,2,50.0,Mode > 60%,3,False,0042,Mostajabi (S1),10.25,0.86
+4,2,2,50.0,Mode >= 70%,3,False,0042,Mostajabi (S1),10.25,0.86
+4,2,2,50.0,Mode >= 80%,4,False,0042,Mostajabi (S1),1.94,0.17
+4,2,2,50.0,Mode >= 50%,2,True,0043,Mostajabi (S2),39.01,3.73
+4,2,2,50.0,Mode >= 60%,3,False,0043,Mostajabi (S2),6.13,0.5
+4,2,2,50.0,Mode > 60%,3,False,0043,Mostajabi (S2),6.13,0.5
+4,2,2,50.0,Mode >= 70%,3,False,0043,Mostajabi (S2),6.13,0.5
+4,2,2,50.0,Mode >= 80%,4,False,0043,Mostajabi (S2),1.3,0.17
+4,2,2,50.0,Mode >= 50%,2,True,0044,Mostajabi (S3),43.75,4.89
+4,2,2,50.0,Mode >= 60%,3,False,0044,Mostajabi (S3),9.63,0.93
+4,2,2,50.0,Mode > 60%,3,False,0044,Mostajabi (S3),9.63,0.93
+4,2,2,50.0,Mode >= 70%,3,False,0044,Mostajabi (S3),9.63,0.93
+4,2,2,50.0,Mode >= 80%,4,False,0044,Mostajabi (S3),1.68,0.16
+4,2,2,50.0,Mode >= 50%,2,True,0045,Kullar,84.84,5.0
+4,2,2,50.0,Mode >= 60%,3,False,0045,Kullar,12.28,-0.76
+4,2,2,50.0,Mode > 60%,3,False,0045,Kullar,12.28,-0.76
+4,2,2,50.0,Mode >= 70%,3,False,0045,Kullar,12.28,-0.76
+4,2,2,50.0,Mode >= 80%,4,False,0045,Kullar,1.68,-0.03
+4,2,2,50.0,Mode >= 50%,2,True,0058,Naragon-Gainey,95.22,12.07
+4,2,2,50.0,Mode >= 60%,3,False,0058,Naragon-Gainey,26.75,0.63
+4,2,2,50.0,Mode > 60%,3,False,0058,Naragon-Gainey,26.75,0.63
+4,2,2,50.0,Mode >= 70%,3,False,0058,Naragon-Gainey,26.75,0.63
+4,2,2,50.0,Mode >= 80%,4,False,0058,Naragon-Gainey,6.37,0.46
+4,2,2,50.0,Mode >= 50%,2,True,0062,Neubauer,79.56,2.88
+4,2,2,50.0,Mode >= 60%,3,False,0062,Neubauer,8.56,-1.01
+4,2,2,50.0,Mode > 60%,3,False,0062,Neubauer,8.56,-1.01
+4,2,2,50.0,Mode >= 70%,3,False,0062,Neubauer,8.56,-1.01
+4,2,2,50.0,Mode >= 80%,4,False,0062,Neubauer,1.33,-0.22
+4,2,2,50.0,Mode >= 50%,2,True,0064,Wright,98.74,12.77
+4,2,2,50.0,Mode >= 60%,3,False,0064,Wright,51.93,1.05
+4,2,2,50.0,Mode > 60%,3,False,0064,Wright,51.93,1.05
+4,2,2,50.0,Mode >= 70%,3,False,0064,Wright,51.93,1.05
+4,2,2,50.0,Mode >= 80%,4,False,0064,Wright,23.44,0.9
+4,2,2,50.0,Mode >= 50%,2,True,0070,van Halem,27.79,3.01
+4,2,2,50.0,Mode >= 60%,3,False,0070,van Halem,0.4,0.01
+4,2,2,50.0,Mode > 60%,3,False,0070,van Halem,0.4,0.01
+4,2,2,50.0,Mode >= 70%,3,False,0070,van Halem,0.4,0.01
+4,2,2,50.0,Mode >= 80%,4,False,0070,van Halem,0.01,0.0
+4,3,1,75.0,Mode >= 50%,2,True,0003,Hawks,98.08,26.73
+4,3,1,75.0,Mode >= 60%,3,True,0003,Hawks,64.71,9.55
+4,3,1,75.0,Mode > 60%,3,True,0003,Hawks,64.71,9.55
+4,3,1,75.0,Mode >= 70%,3,True,0003,Hawks,64.71,9.55
+4,3,1,75.0,Mode >= 80%,4,False,0003,Hawks,20.69,2.19
+4,3,1,75.0,Mode >= 50%,2,True,0006,Rowland,42.64,5.94
+4,3,1,75.0,Mode >= 60%,3,True,0006,Rowland,14.13,2.31
+4,3,1,75.0,Mode > 60%,3,True,0006,Rowland,14.13,2.31
+4,3,1,75.0,Mode >= 70%,3,True,0006,Rowland,14.13,2.31
+4,3,1,75.0,Mode >= 80%,4,False,0006,Rowland,0.64,0.09
+4,3,1,75.0,Mode >= 50%,2,True,0034,Reeves,24.35,2.38
+4,3,1,75.0,Mode >= 60%,3,True,0034,Reeves,4.46,0.7
+4,3,1,75.0,Mode > 60%,3,True,0034,Reeves,4.46,0.7
+4,3,1,75.0,Mode >= 70%,3,True,0034,Reeves,4.46,0.7
+4,3,1,75.0,Mode >= 80%,4,False,0034,Reeves,0.8,0.01
+4,3,1,75.0,Mode >= 50%,2,True,0037,Fisher,23.82,1.54
+4,3,1,75.0,Mode >= 60%,3,True,0037,Fisher,4.65,0.53
+4,3,1,75.0,Mode > 60%,3,True,0037,Fisher,4.65,0.53
+4,3,1,75.0,Mode >= 70%,3,True,0037,Fisher,4.65,0.53
+4,3,1,75.0,Mode >= 80%,4,False,0037,Fisher,0.88,-0.04
+4,3,1,75.0,Mode >= 50%,2,True,0042,Mostajabi (S1),60.16,8.84
+4,3,1,75.0,Mode >= 60%,3,True,0042,Mostajabi (S1),34.82,5.11
+4,3,1,75.0,Mode > 60%,3,True,0042,Mostajabi (S1),34.82,5.11
+4,3,1,75.0,Mode >= 70%,3,True,0042,Mostajabi (S1),34.82,5.11
+4,3,1,75.0,Mode >= 80%,4,False,0042,Mostajabi (S1),4.87,0.53
+4,3,1,75.0,Mode >= 50%,2,True,0043,Mostajabi (S2),48.18,6.46
+4,3,1,75.0,Mode >= 60%,3,True,0043,Mostajabi (S2),21.49,3.96
+4,3,1,75.0,Mode > 60%,3,True,0043,Mostajabi (S2),21.49,3.96
+4,3,1,75.0,Mode >= 70%,3,True,0043,Mostajabi (S2),21.49,3.96
+4,3,1,75.0,Mode >= 80%,4,False,0043,Mostajabi (S2),2.29,0.36
+4,3,1,75.0,Mode >= 50%,2,True,0044,Mostajabi (S3),51.92,7.84
+4,3,1,75.0,Mode >= 60%,3,True,0044,Mostajabi (S3),26.51,4.64
+4,3,1,75.0,Mode > 60%,3,True,0044,Mostajabi (S3),26.51,4.64
+4,3,1,75.0,Mode >= 70%,3,True,0044,Mostajabi (S3),26.51,4.64
+4,3,1,75.0,Mode >= 80%,4,False,0044,Mostajabi (S3),4.22,0.62
+4,3,1,75.0,Mode >= 50%,2,True,0045,Kullar,89.28,17.9
+4,3,1,75.0,Mode >= 60%,3,True,0045,Kullar,39.84,7.34
+4,3,1,75.0,Mode > 60%,3,True,0045,Kullar,39.84,7.34
+4,3,1,75.0,Mode >= 70%,3,True,0045,Kullar,39.84,7.34
+4,3,1,75.0,Mode >= 80%,4,False,0045,Kullar,2.1,0.11
+4,3,1,75.0,Mode >= 50%,2,True,0058,Naragon-Gainey,96.91,29.4
+4,3,1,75.0,Mode >= 60%,3,True,0058,Naragon-Gainey,55.23,10.2
+4,3,1,75.0,Mode > 60%,3,True,0058,Naragon-Gainey,55.23,10.2
+4,3,1,75.0,Mode >= 70%,3,True,0058,Naragon-Gainey,55.23,10.2
+4,3,1,75.0,Mode >= 80%,4,False,0058,Naragon-Gainey,8.38,0.89
+4,3,1,75.0,Mode >= 50%,2,True,0062,Neubauer,87.28,12.55
+4,3,1,75.0,Mode >= 60%,3,True,0062,Neubauer,33.57,4.8
+4,3,1,75.0,Mode > 60%,3,True,0062,Neubauer,33.57,4.8
+4,3,1,75.0,Mode >= 70%,3,True,0062,Neubauer,33.57,4.8
+4,3,1,75.0,Mode >= 80%,4,False,0062,Neubauer,1.71,-0.13
+4,3,1,75.0,Mode >= 50%,2,True,0064,Wright,99.44,30.0
+4,3,1,75.0,Mode >= 60%,3,True,0064,Wright,84.43,12.38
+4,3,1,75.0,Mode > 60%,3,True,0064,Wright,84.43,12.38
+4,3,1,75.0,Mode >= 70%,3,True,0064,Wright,84.43,12.38
+4,3,1,75.0,Mode >= 80%,4,False,0064,Wright,34.01,1.82
+4,3,1,75.0,Mode >= 50%,2,True,0070,van Halem,39.92,5.52
+4,3,1,75.0,Mode >= 60%,3,True,0070,van Halem,13.1,2.06
+4,3,1,75.0,Mode > 60%,3,True,0070,van Halem,13.1,2.06
+4,3,1,75.0,Mode >= 70%,3,True,0070,van Halem,13.1,2.06
+4,3,1,75.0,Mode >= 80%,4,False,0070,van Halem,0.12,0.01
+4,4,0,100.0,Mode >= 50%,2,True,0003,Hawks,98.89,29.42
+4,4,0,100.0,Mode >= 60%,3,True,0003,Hawks,76.54,14.42
+4,4,0,100.0,Mode > 60%,3,True,0003,Hawks,76.54,14.42
+4,4,0,100.0,Mode >= 70%,3,True,0003,Hawks,76.54,14.42
+4,4,0,100.0,Mode >= 80%,4,True,0003,Hawks,47.34,7.77
+4,4,0,100.0,Mode >= 50%,2,True,0006,Rowland,53.96,8.92
+4,4,0,100.0,Mode >= 60%,3,True,0006,Rowland,23.18,3.99
+4,4,0,100.0,Mode > 60%,3,True,0006,Rowland,23.18,3.99
+4,4,0,100.0,Mode >= 70%,3,True,0006,Rowland,23.18,3.99
+4,4,0,100.0,Mode >= 80%,4,True,0006,Rowland,9.88,1.71
+4,4,0,100.0,Mode >= 50%,2,True,0034,Reeves,29.98,2.64
+4,4,0,100.0,Mode >= 60%,3,True,0034,Reeves,6.98,1.34
+4,4,0,100.0,Mode > 60%,3,True,0034,Reeves,6.98,1.34
+4,4,0,100.0,Mode >= 70%,3,True,0034,Reeves,6.98,1.34
+4,4,0,100.0,Mode >= 80%,4,True,0034,Reeves,1.83,0.32
+4,4,0,100.0,Mode >= 50%,2,True,0037,Fisher,28.68,2.61
+4,4,0,100.0,Mode >= 60%,3,True,0037,Fisher,7.04,1.12
+4,4,0,100.0,Mode > 60%,3,True,0037,Fisher,7.04,1.12
+4,4,0,100.0,Mode >= 70%,3,True,0037,Fisher,7.04,1.12
+4,4,0,100.0,Mode >= 80%,4,True,0037,Fisher,2.1,0.31
+4,4,0,100.0,Mode >= 50%,2,True,0042,Mostajabi (S1),66.87,11.13
+4,4,0,100.0,Mode >= 60%,3,True,0042,Mostajabi (S1),45.03,7.26
+4,4,0,100.0,Mode > 60%,3,True,0042,Mostajabi (S1),45.03,7.26
+4,4,0,100.0,Mode >= 70%,3,True,0042,Mostajabi (S1),45.03,7.26
+4,4,0,100.0,Mode >= 80%,4,True,0042,Mostajabi (S1),27.44,4.13
+4,4,0,100.0,Mode >= 50%,2,True,0043,Mostajabi (S2),55.16,8.62
+4,4,0,100.0,Mode >= 60%,3,True,0043,Mostajabi (S2),29.35,5.73
+4,4,0,100.0,Mode > 60%,3,True,0043,Mostajabi (S2),29.35,5.73
+4,4,0,100.0,Mode >= 70%,3,True,0043,Mostajabi (S2),29.35,5.73
+4,4,0,100.0,Mode >= 80%,4,True,0043,Mostajabi (S2),15.49,3.22
+4,4,0,100.0,Mode >= 50%,2,True,0044,Mostajabi (S3),58.78,10.24
+4,4,0,100.0,Mode >= 60%,3,True,0044,Mostajabi (S3),34.19,6.51
+4,4,0,100.0,Mode > 60%,3,True,0044,Mostajabi (S3),34.19,6.51
+4,4,0,100.0,Mode >= 70%,3,True,0044,Mostajabi (S3),34.19,6.51
+4,4,0,100.0,Mode >= 80%,4,True,0044,Mostajabi (S3),19.98,3.78
+4,4,0,100.0,Mode >= 50%,2,True,0045,Kullar,92.95,22.01
+4,4,0,100.0,Mode >= 60%,3,True,0045,Kullar,53.46,11.79
+4,4,0,100.0,Mode > 60%,3,True,0045,Kullar,53.46,11.79
+4,4,0,100.0,Mode >= 70%,3,True,0045,Kullar,53.46,11.79
+4,4,0,100.0,Mode >= 80%,4,True,0045,Kullar,27.62,6.23
+4,4,0,100.0,Mode >= 50%,2,True,0058,Naragon-Gainey,98.28,27.54
+4,4,0,100.0,Mode >= 60%,3,True,0058,Naragon-Gainey,68.0,13.39
+4,4,0,100.0,Mode > 60%,3,True,0058,Naragon-Gainey,68.0,13.39
+4,4,0,100.0,Mode >= 70%,3,True,0058,Naragon-Gainey,68.0,13.39
+4,4,0,100.0,Mode >= 80%,4,True,0058,Naragon-Gainey,36.9,7.97
+4,4,0,100.0,Mode >= 50%,2,True,0062,Neubauer,92.75,18.63
+4,4,0,100.0,Mode >= 60%,3,True,0062,Neubauer,54.69,9.98
+4,4,0,100.0,Mode > 60%,3,True,0062,Neubauer,54.69,9.98
+4,4,0,100.0,Mode >= 70%,3,True,0062,Neubauer,54.69,9.98
+4,4,0,100.0,Mode >= 80%,4,True,0062,Neubauer,19.62,3.34
+4,4,0,100.0,Mode >= 50%,2,True,0064,Wright,99.54,31.47
+4,4,0,100.0,Mode >= 60%,3,True,0064,Wright,88.49,16.31
+4,4,0,100.0,Mode > 60%,3,True,0064,Wright,88.49,16.31
+4,4,0,100.0,Mode >= 70%,3,True,0064,Wright,88.49,16.31
+4,4,0,100.0,Mode >= 80%,4,True,0064,Wright,69.16,9.09
+4,4,0,100.0,Mode >= 50%,2,True,0070,van Halem,53.68,8.94
+4,4,0,100.0,Mode >= 60%,3,True,0070,van Halem,24.27,3.9
+4,4,0,100.0,Mode > 60%,3,True,0070,van Halem,24.27,3.9
+4,4,0,100.0,Mode >= 70%,3,True,0070,van Halem,24.27,3.9
+4,4,0,100.0,Mode >= 80%,4,True,0070,van Halem,10.82,1.76
+5,2,3,40.0,Mode >= 50%,3,False,0003,Hawks,67.73,2.54
+5,2,3,40.0,Mode >= 60%,3,False,0003,Hawks,67.73,2.54
+5,2,3,40.0,Mode > 60%,4,False,0003,Hawks,31.56,1.78
+5,2,3,40.0,Mode >= 70%,4,False,0003,Hawks,31.56,1.78
+5,2,3,40.0,Mode >= 80%,4,False,0003,Hawks,31.56,1.78
+5,2,3,40.0,Mode >= 50%,3,False,0006,Rowland,4.13,0.21
+5,2,3,40.0,Mode >= 60%,3,False,0006,Rowland,4.13,0.21
+5,2,3,40.0,Mode > 60%,4,False,0006,Rowland,0.23,-0.01
+5,2,3,40.0,Mode >= 70%,4,False,0006,Rowland,0.23,-0.01
+5,2,3,40.0,Mode >= 80%,4,False,0006,Rowland,0.23,-0.01
+5,2,3,40.0,Mode >= 50%,3,False,0034,Reeves,7.55,0.52
+5,2,3,40.0,Mode >= 60%,3,False,0034,Reeves,7.55,0.52
+5,2,3,40.0,Mode > 60%,4,False,0034,Reeves,2.33,0.17
+5,2,3,40.0,Mode >= 70%,4,False,0034,Reeves,2.33,0.17
+5,2,3,40.0,Mode >= 80%,4,False,0034,Reeves,2.33,0.17
+5,2,3,40.0,Mode >= 50%,3,False,0037,Fisher,5.86,0.06
+5,2,3,40.0,Mode >= 60%,3,False,0037,Fisher,5.86,0.06
+5,2,3,40.0,Mode > 60%,4,False,0037,Fisher,1.52,-0.13
+5,2,3,40.0,Mode >= 70%,4,False,0037,Fisher,1.52,-0.13
+5,2,3,40.0,Mode >= 80%,4,False,0037,Fisher,1.52,-0.13
+5,2,3,40.0,Mode >= 50%,3,False,0042,Mostajabi (S1),15.17,1.12
+5,2,3,40.0,Mode >= 60%,3,False,0042,Mostajabi (S1),15.17,1.12
+5,2,3,40.0,Mode > 60%,4,False,0042,Mostajabi (S1),4.58,0.33
+5,2,3,40.0,Mode >= 70%,4,False,0042,Mostajabi (S1),4.58,0.33
+5,2,3,40.0,Mode >= 80%,4,False,0042,Mostajabi (S1),4.58,0.33
+5,2,3,40.0,Mode >= 50%,3,False,0043,Mostajabi (S2),9.62,0.43
+5,2,3,40.0,Mode >= 60%,3,False,0043,Mostajabi (S2),9.62,0.43
+5,2,3,40.0,Mode > 60%,4,False,0043,Mostajabi (S2),2.61,0.17
+5,2,3,40.0,Mode >= 70%,4,False,0043,Mostajabi (S2),2.61,0.17
+5,2,3,40.0,Mode >= 80%,4,False,0043,Mostajabi (S2),2.61,0.17
+5,2,3,40.0,Mode >= 50%,3,False,0044,Mostajabi (S3),15.51,1.2
+5,2,3,40.0,Mode >= 60%,3,False,0044,Mostajabi (S3),15.51,1.2
+5,2,3,40.0,Mode > 60%,4,False,0044,Mostajabi (S3),3.94,0.22
+5,2,3,40.0,Mode >= 70%,4,False,0044,Mostajabi (S3),3.94,0.22
+5,2,3,40.0,Mode >= 80%,4,False,0044,Mostajabi (S3),3.94,0.22
+5,2,3,40.0,Mode >= 50%,3,False,0045,Kullar,37.37,-1.98
+5,2,3,40.0,Mode >= 60%,3,False,0045,Kullar,37.37,-1.98
+5,2,3,40.0,Mode > 60%,4,False,0045,Kullar,6.38,-0.51
+5,2,3,40.0,Mode >= 70%,4,False,0045,Kullar,6.38,-0.51
+5,2,3,40.0,Mode >= 80%,4,False,0045,Kullar,6.38,-0.51
+5,2,3,40.0,Mode >= 50%,3,False,0058,Naragon-Gainey,59.44,-0.56
+5,2,3,40.0,Mode >= 60%,3,False,0058,Naragon-Gainey,59.44,-0.56
+5,2,3,40.0,Mode > 60%,4,False,0058,Naragon-Gainey,16.0,0.35
+5,2,3,40.0,Mode >= 70%,4,False,0058,Naragon-Gainey,16.0,0.35
+5,2,3,40.0,Mode >= 80%,4,False,0058,Naragon-Gainey,16.0,0.35
+5,2,3,40.0,Mode >= 50%,3,False,0062,Neubauer,29.07,-2.0
+5,2,3,40.0,Mode >= 60%,3,False,0062,Neubauer,29.07,-2.0
+5,2,3,40.0,Mode > 60%,4,False,0062,Neubauer,3.98,-0.62
+5,2,3,40.0,Mode >= 70%,4,False,0062,Neubauer,3.98,-0.62
+5,2,3,40.0,Mode >= 80%,4,False,0062,Neubauer,3.98,-0.62
+5,2,3,40.0,Mode >= 50%,3,False,0064,Wright,76.74,1.42
+5,2,3,40.0,Mode >= 60%,3,False,0064,Wright,76.74,1.42
+5,2,3,40.0,Mode > 60%,4,False,0064,Wright,38.57,0.8
+5,2,3,40.0,Mode >= 70%,4,False,0064,Wright,38.57,0.8
+5,2,3,40.0,Mode >= 80%,4,False,0064,Wright,38.57,0.8
+5,2,3,40.0,Mode >= 50%,3,False,0070,van Halem,2.64,0.26
+5,2,3,40.0,Mode >= 60%,3,False,0070,van Halem,2.64,0.26
+5,2,3,40.0,Mode > 60%,4,False,0070,van Halem,0.05,0.0
+5,2,3,40.0,Mode >= 70%,4,False,0070,van Halem,0.05,0.0
+5,2,3,40.0,Mode >= 80%,4,False,0070,van Halem,0.05,0.0
+5,3,2,60.0,Mode >= 50%,3,True,0003,Hawks,77.74,10.85
+5,3,2,60.0,Mode >= 60%,3,True,0003,Hawks,77.74,10.85
+5,3,2,60.0,Mode > 60%,4,False,0003,Hawks,33.99,2.88
+5,3,2,60.0,Mode >= 70%,4,False,0003,Hawks,33.99,2.88
+5,3,2,60.0,Mode >= 80%,4,False,0003,Hawks,33.99,2.88
+5,3,2,60.0,Mode >= 50%,3,True,0006,Rowland,15.25,2.34
+5,3,2,60.0,Mode >= 60%,3,True,0006,Rowland,15.25,2.34
+5,3,2,60.0,Mode > 60%,4,False,0006,Rowland,1.34,0.18
+5,3,2,60.0,Mode >= 70%,4,False,0006,Rowland,1.34,0.18
+5,3,2,60.0,Mode >= 80%,4,False,0006,Rowland,1.34,0.18
+5,3,2,60.0,Mode >= 50%,3,True,0034,Reeves,6.7,0.94
+5,3,2,60.0,Mode >= 60%,3,True,0034,Reeves,6.7,0.94
+5,3,2,60.0,Mode > 60%,4,False,0034,Reeves,1.72,0.11
+5,3,2,60.0,Mode >= 70%,4,False,0034,Reeves,1.72,0.11
+5,3,2,60.0,Mode >= 80%,4,False,0034,Reeves,1.72,0.11
+5,3,2,60.0,Mode >= 50%,3,True,0037,Fisher,7.03,0.53
+5,3,2,60.0,Mode >= 60%,3,True,0037,Fisher,7.03,0.53
+5,3,2,60.0,Mode > 60%,4,False,0037,Fisher,1.77,-0.04
+5,3,2,60.0,Mode >= 70%,4,False,0037,Fisher,1.77,-0.04
+5,3,2,60.0,Mode >= 80%,4,False,0037,Fisher,1.77,-0.04
+5,3,2,60.0,Mode >= 50%,3,True,0042,Mostajabi (S1),37.14,5.18
+5,3,2,60.0,Mode >= 60%,3,True,0042,Mostajabi (S1),37.14,5.18
+5,3,2,60.0,Mode > 60%,4,False,0042,Mostajabi (S1),8.83,0.91
+5,3,2,60.0,Mode >= 70%,4,False,0042,Mostajabi (S1),8.83,0.91
+5,3,2,60.0,Mode >= 80%,4,False,0042,Mostajabi (S1),8.83,0.91
+5,3,2,60.0,Mode >= 50%,3,True,0043,Mostajabi (S2),23.07,3.69
+5,3,2,60.0,Mode >= 60%,3,True,0043,Mostajabi (S2),23.07,3.69
+5,3,2,60.0,Mode > 60%,4,False,0043,Mostajabi (S2),4.08,0.54
+5,3,2,60.0,Mode >= 70%,4,False,0043,Mostajabi (S2),4.08,0.54
+5,3,2,60.0,Mode >= 80%,4,False,0043,Mostajabi (S2),4.08,0.54
+5,3,2,60.0,Mode >= 50%,3,True,0044,Mostajabi (S3),28.76,4.61
+5,3,2,60.0,Mode >= 60%,3,True,0044,Mostajabi (S3),28.76,4.61
+5,3,2,60.0,Mode > 60%,4,False,0044,Mostajabi (S3),6.94,0.89
+5,3,2,60.0,Mode >= 70%,4,False,0044,Mostajabi (S3),6.94,0.89
+5,3,2,60.0,Mode >= 80%,4,False,0044,Mostajabi (S3),6.94,0.89
+5,3,2,60.0,Mode >= 50%,3,True,0045,Kullar,50.03,6.71
+5,3,2,60.0,Mode >= 60%,3,True,0045,Kullar,50.03,6.71
+5,3,2,60.0,Mode > 60%,4,False,0045,Kullar,5.67,0.01
+5,3,2,60.0,Mode >= 70%,4,False,0045,Kullar,5.67,0.01
+5,3,2,60.0,Mode >= 80%,4,False,0045,Kullar,5.67,0.01
+5,3,2,60.0,Mode >= 50%,3,True,0058,Naragon-Gainey,69.38,11.77
+5,3,2,60.0,Mode >= 60%,3,True,0058,Naragon-Gainey,69.38,11.77
+5,3,2,60.0,Mode > 60%,4,False,0058,Naragon-Gainey,17.32,1.33
+5,3,2,60.0,Mode >= 70%,4,False,0058,Naragon-Gainey,17.32,1.33
+5,3,2,60.0,Mode >= 80%,4,False,0058,Naragon-Gainey,17.32,1.33
+5,3,2,60.0,Mode >= 50%,3,True,0062,Neubauer,37.9,3.04
+5,3,2,60.0,Mode >= 60%,3,True,0062,Neubauer,37.9,3.04
+5,3,2,60.0,Mode > 60%,4,False,0062,Neubauer,3.55,-0.29
+5,3,2,60.0,Mode >= 70%,4,False,0062,Neubauer,3.55,-0.29
+5,3,2,60.0,Mode >= 80%,4,False,0062,Neubauer,3.55,-0.29
+5,3,2,60.0,Mode >= 50%,3,True,0064,Wright,91.47,12.66
+5,3,2,60.0,Mode >= 60%,3,True,0064,Wright,91.47,12.66
+5,3,2,60.0,Mode > 60%,4,False,0064,Wright,47.78,1.94
+5,3,2,60.0,Mode >= 70%,4,False,0064,Wright,47.78,1.94
+5,3,2,60.0,Mode >= 80%,4,False,0064,Wright,47.78,1.94
+5,3,2,60.0,Mode >= 50%,3,True,0070,van Halem,13.96,2.12
+5,3,2,60.0,Mode >= 60%,3,True,0070,van Halem,13.96,2.12
+5,3,2,60.0,Mode > 60%,4,False,0070,van Halem,0.26,0.03
+5,3,2,60.0,Mode >= 70%,4,False,0070,van Halem,0.26,0.03
+5,3,2,60.0,Mode >= 80%,4,False,0070,van Halem,0.26,0.03
+5,4,1,80.0,Mode >= 50%,3,True,0003,Hawks,85.67,17.16
+5,4,1,80.0,Mode >= 60%,3,True,0003,Hawks,85.67,17.16
+5,4,1,80.0,Mode > 60%,4,True,0003,Hawks,56.9,9.33
+5,4,1,80.0,Mode >= 70%,4,True,0003,Hawks,56.9,9.33
+5,4,1,80.0,Mode >= 80%,4,True,0003,Hawks,56.9,9.33
+5,4,1,80.0,Mode >= 50%,3,True,0006,Rowland,24.08,4.05
+5,4,1,80.0,Mode >= 60%,3,True,0006,Rowland,24.08,4.05
+5,4,1,80.0,Mode > 60%,4,True,0006,Rowland,10.51,1.8
+5,4,1,80.0,Mode >= 70%,4,True,0006,Rowland,10.51,1.8
+5,4,1,80.0,Mode >= 80%,4,True,0006,Rowland,10.51,1.8
+5,4,1,80.0,Mode >= 50%,3,True,0034,Reeves,8.52,1.48
+5,4,1,80.0,Mode >= 60%,3,True,0034,Reeves,8.52,1.48
+5,4,1,80.0,Mode > 60%,4,True,0034,Reeves,2.47,0.38
+5,4,1,80.0,Mode >= 70%,4,True,0034,Reeves,2.47,0.38
+5,4,1,80.0,Mode >= 80%,4,True,0034,Reeves,2.47,0.38
+5,4,1,80.0,Mode >= 50%,3,True,0037,Fisher,8.73,1.15
+5,4,1,80.0,Mode >= 60%,3,True,0037,Fisher,8.73,1.15
+5,4,1,80.0,Mode > 60%,4,True,0037,Fisher,2.96,0.36
+5,4,1,80.0,Mode >= 70%,4,True,0037,Fisher,2.96,0.36
+5,4,1,80.0,Mode >= 80%,4,True,0037,Fisher,2.96,0.36
+5,4,1,80.0,Mode >= 50%,3,True,0042,Mostajabi (S1),46.69,7.33
+5,4,1,80.0,Mode >= 60%,3,True,0042,Mostajabi (S1),46.69,7.33
+5,4,1,80.0,Mode > 60%,4,True,0042,Mostajabi (S1),29.43,4.38
+5,4,1,80.0,Mode >= 70%,4,True,0042,Mostajabi (S1),29.43,4.38
+5,4,1,80.0,Mode >= 80%,4,True,0042,Mostajabi (S1),29.43,4.38
+5,4,1,80.0,Mode >= 50%,3,True,0043,Mostajabi (S2),31.35,5.68
+5,4,1,80.0,Mode >= 60%,3,True,0043,Mostajabi (S2),31.35,5.68
+5,4,1,80.0,Mode > 60%,4,True,0043,Mostajabi (S2),17.07,3.4
+5,4,1,80.0,Mode >= 70%,4,True,0043,Mostajabi (S2),17.07,3.4
+5,4,1,80.0,Mode >= 80%,4,True,0043,Mostajabi (S2),17.07,3.4
+5,4,1,80.0,Mode >= 50%,3,True,0044,Mostajabi (S3),36.39,6.56
+5,4,1,80.0,Mode >= 60%,3,True,0044,Mostajabi (S3),36.39,6.56
+5,4,1,80.0,Mode > 60%,4,True,0044,Mostajabi (S3),22.33,4.09
+5,4,1,80.0,Mode >= 70%,4,True,0044,Mostajabi (S3),22.33,4.09
+5,4,1,80.0,Mode >= 80%,4,True,0044,Mostajabi (S3),22.33,4.09
+5,4,1,80.0,Mode >= 50%,3,True,0045,Kullar,60.65,12.25
+5,4,1,80.0,Mode >= 60%,3,True,0045,Kullar,60.65,12.25
+5,4,1,80.0,Mode > 60%,4,True,0045,Kullar,30.51,6.44
+5,4,1,80.0,Mode >= 70%,4,True,0045,Kullar,30.51,6.44
+5,4,1,80.0,Mode >= 80%,4,True,0045,Kullar,30.51,6.44
+5,4,1,80.0,Mode >= 50%,3,True,0058,Naragon-Gainey,78.9,17.1
+5,4,1,80.0,Mode >= 60%,3,True,0058,Naragon-Gainey,78.9,17.1
+5,4,1,80.0,Mode > 60%,4,True,0058,Naragon-Gainey,43.7,9.05
+5,4,1,80.0,Mode >= 70%,4,True,0058,Naragon-Gainey,43.7,9.05
+5,4,1,80.0,Mode >= 80%,4,True,0058,Naragon-Gainey,43.7,9.05
+5,4,1,80.0,Mode >= 50%,3,True,0062,Neubauer,59.14,9.35
+5,4,1,80.0,Mode >= 60%,3,True,0062,Neubauer,59.14,9.35
+5,4,1,80.0,Mode > 60%,4,True,0062,Neubauer,21.51,3.27
+5,4,1,80.0,Mode >= 70%,4,True,0062,Neubauer,21.51,3.27
+5,4,1,80.0,Mode >= 80%,4,True,0062,Neubauer,21.51,3.27
+5,4,1,80.0,Mode >= 50%,3,True,0064,Wright,94.04,19.54
+5,4,1,80.0,Mode >= 60%,3,True,0064,Wright,94.04,19.54
+5,4,1,80.0,Mode > 60%,4,True,0064,Wright,77.35,11.03
+5,4,1,80.0,Mode >= 70%,4,True,0064,Wright,77.35,11.03
+5,4,1,80.0,Mode >= 80%,4,True,0064,Wright,77.35,11.03
+5,4,1,80.0,Mode >= 50%,3,True,0070,van Halem,23.47,3.76
+5,4,1,80.0,Mode >= 60%,3,True,0070,van Halem,23.47,3.76
+5,4,1,80.0,Mode > 60%,4,True,0070,van Halem,10.42,1.7
+5,4,1,80.0,Mode >= 70%,4,True,0070,van Halem,10.42,1.7
+5,4,1,80.0,Mode >= 80%,4,True,0070,van Halem,10.42,1.7
+6,2,4,33.3,Mode >= 50%,3,False,0003,Hawks,84.97,1.94
+6,2,4,33.3,Mode >= 60%,4,False,0003,Hawks,49.61,2.17
+6,2,4,33.3,Mode > 60%,4,False,0003,Hawks,49.61,2.17
+6,2,4,33.3,Mode >= 70%,5,False,0003,Hawks,24.85,1.56
+6,2,4,33.3,Mode >= 80%,5,False,0003,Hawks,24.85,1.56
+6,2,4,33.3,Mode >= 50%,3,False,0006,Rowland,6.59,0.29
+6,2,4,33.3,Mode >= 60%,4,False,0006,Rowland,0.87,-0.07
+6,2,4,33.3,Mode > 60%,4,False,0006,Rowland,0.87,-0.07
+6,2,4,33.3,Mode >= 70%,5,False,0006,Rowland,0.08,-0.0
+6,2,4,33.3,Mode >= 80%,5,False,0006,Rowland,0.08,-0.0
+6,2,4,33.3,Mode >= 50%,3,False,0034,Reeves,12.37,0.66
+6,2,4,33.3,Mode >= 60%,4,False,0034,Reeves,5.02,0.42
+6,2,4,33.3,Mode > 60%,4,False,0034,Reeves,5.02,0.42
+6,2,4,33.3,Mode >= 70%,5,False,0034,Reeves,1.95,0.12
+6,2,4,33.3,Mode >= 80%,5,False,0034,Reeves,1.95,0.12
+6,2,4,33.3,Mode >= 50%,3,False,0037,Fisher,9.09,0.1
+6,2,4,33.3,Mode >= 60%,4,False,0037,Fisher,3.2,-0.08
+6,2,4,33.3,Mode > 60%,4,False,0037,Fisher,3.2,-0.08
+6,2,4,33.3,Mode >= 70%,5,False,0037,Fisher,1.1,-0.12
+6,2,4,33.3,Mode >= 80%,5,False,0037,Fisher,1.1,-0.12
+6,2,4,33.3,Mode >= 50%,3,False,0042,Mostajabi (S1),18.6,1.22
+6,2,4,33.3,Mode >= 60%,4,False,0042,Mostajabi (S1),7.57,0.45
+6,2,4,33.3,Mode > 60%,4,False,0042,Mostajabi (S1),7.57,0.45
+6,2,4,33.3,Mode >= 70%,5,False,0042,Mostajabi (S1),2.38,0.14
+6,2,4,33.3,Mode >= 80%,5,False,0042,Mostajabi (S1),2.38,0.14
+6,2,4,33.3,Mode >= 50%,3,False,0043,Mostajabi (S2),13.39,0.38
+6,2,4,33.3,Mode >= 60%,4,False,0043,Mostajabi (S2),5.11,0.18
+6,2,4,33.3,Mode > 60%,4,False,0043,Mostajabi (S2),5.11,0.18
+6,2,4,33.3,Mode >= 70%,5,False,0043,Mostajabi (S2),1.76,0.09
+6,2,4,33.3,Mode >= 80%,5,False,0043,Mostajabi (S2),1.76,0.09
+6,2,4,33.3,Mode >= 50%,3,False,0044,Mostajabi (S3),20.74,1.56
+6,2,4,33.3,Mode >= 60%,4,False,0044,Mostajabi (S3),8.11,0.36
+6,2,4,33.3,Mode > 60%,4,False,0044,Mostajabi (S3),8.11,0.36
+6,2,4,33.3,Mode >= 70%,5,False,0044,Mostajabi (S3),2.09,0.02
+6,2,4,33.3,Mode >= 80%,5,False,0044,Mostajabi (S3),2.09,0.02
+6,2,4,33.3,Mode >= 50%,3,False,0045,Kullar,60.61,-3.48
+6,2,4,33.3,Mode >= 60%,4,False,0045,Kullar,22.68,-1.25
+6,2,4,33.3,Mode > 60%,4,False,0045,Kullar,22.68,-1.25
+6,2,4,33.3,Mode >= 70%,5,False,0045,Kullar,4.05,-0.35
+6,2,4,33.3,Mode >= 80%,5,False,0045,Kullar,4.05,-0.35
+6,2,4,33.3,Mode >= 50%,3,False,0058,Naragon-Gainey,80.52,-1.62
+6,2,4,33.3,Mode >= 60%,4,False,0058,Naragon-Gainey,39.69,-0.64
+6,2,4,33.3,Mode > 60%,4,False,0058,Naragon-Gainey,39.69,-0.64
+6,2,4,33.3,Mode >= 70%,5,False,0058,Naragon-Gainey,11.46,0.3
+6,2,4,33.3,Mode >= 80%,5,False,0058,Naragon-Gainey,11.46,0.3
+6,2,4,33.3,Mode >= 50%,3,False,0062,Neubauer,52.16,-2.47
+6,2,4,33.3,Mode >= 60%,4,False,0062,Neubauer,16.02,-1.3
+6,2,4,33.3,Mode > 60%,4,False,0062,Neubauer,16.02,-1.3
+6,2,4,33.3,Mode >= 70%,5,False,0062,Neubauer,2.59,-0.44
+6,2,4,33.3,Mode >= 80%,5,False,0062,Neubauer,2.59,-0.44
+6,2,4,33.3,Mode >= 50%,3,False,0064,Wright,89.45,1.29
+6,2,4,33.3,Mode >= 60%,4,False,0064,Wright,57.92,1.03
+6,2,4,33.3,Mode > 60%,4,False,0064,Wright,57.92,1.03
+6,2,4,33.3,Mode >= 70%,5,False,0064,Wright,31.13,0.74
+6,2,4,33.3,Mode >= 80%,5,False,0064,Wright,31.13,0.74
+6,2,4,33.3,Mode >= 50%,3,False,0070,van Halem,4.93,0.48
+6,2,4,33.3,Mode >= 60%,4,False,0070,van Halem,1.14,0.16
+6,2,4,33.3,Mode > 60%,4,False,0070,van Halem,1.14,0.16
+6,2,4,33.3,Mode >= 70%,5,False,0070,van Halem,0.0,0.0
+6,2,4,33.3,Mode >= 80%,5,False,0070,van Halem,0.0,0.0
+6,3,3,50.0,Mode >= 50%,3,True,0003,Hawks,88.88,11.44
+6,3,3,50.0,Mode >= 60%,4,False,0003,Hawks,46.2,2.84
+6,3,3,50.0,Mode > 60%,4,False,0003,Hawks,46.2,2.84
+6,3,3,50.0,Mode >= 70%,5,False,0003,Hawks,25.81,2.13
+6,3,3,50.0,Mode >= 80%,5,False,0003,Hawks,25.81,2.13
+6,3,3,50.0,Mode >= 50%,3,True,0006,Rowland,17.0,2.32
+6,3,3,50.0,Mode >= 60%,4,False,0006,Rowland,2.13,0.24
+6,3,3,50.0,Mode > 60%,4,False,0006,Rowland,2.13,0.24
+6,3,3,50.0,Mode >= 70%,5,False,0006,Rowland,0.11,0.0
+6,3,3,50.0,Mode >= 80%,5,False,0006,Rowland,0.11,0.0
+6,3,3,50.0,Mode >= 50%,3,True,0034,Reeves,10.62,1.13
+6,3,3,50.0,Mode >= 60%,4,False,0034,Reeves,3.17,0.28
+6,3,3,50.0,Mode > 60%,4,False,0034,Reeves,3.17,0.28
+6,3,3,50.0,Mode >= 70%,5,False,0034,Reeves,1.36,0.05
+6,3,3,50.0,Mode >= 80%,5,False,0034,Reeves,1.36,0.05
+6,3,3,50.0,Mode >= 50%,3,True,0037,Fisher,9.58,0.54
+6,3,3,50.0,Mode >= 60%,4,False,0037,Fisher,2.76,-0.06
+6,3,3,50.0,Mode > 60%,4,False,0037,Fisher,2.76,-0.06
+6,3,3,50.0,Mode >= 70%,5,False,0037,Fisher,1.07,-0.1
+6,3,3,50.0,Mode >= 80%,5,False,0037,Fisher,1.07,-0.1
+6,3,3,50.0,Mode >= 50%,3,True,0042,Mostajabi (S1),38.19,5.04
+6,3,3,50.0,Mode >= 60%,4,False,0042,Mostajabi (S1),11.08,1.03
+6,3,3,50.0,Mode > 60%,4,False,0042,Mostajabi (S1),11.08,1.03
+6,3,3,50.0,Mode >= 70%,5,False,0042,Mostajabi (S1),3.59,0.33
+6,3,3,50.0,Mode >= 80%,5,False,0042,Mostajabi (S1),3.59,0.33
+6,3,3,50.0,Mode >= 50%,3,True,0043,Mostajabi (S2),26.08,3.53
+6,3,3,50.0,Mode >= 60%,4,False,0043,Mostajabi (S2),6.2,0.58
+6,3,3,50.0,Mode > 60%,4,False,0043,Mostajabi (S2),6.2,0.58
+6,3,3,50.0,Mode >= 70%,5,False,0043,Mostajabi (S2),2.08,0.24
+6,3,3,50.0,Mode >= 80%,5,False,0043,Mostajabi (S2),2.08,0.24
+6,3,3,50.0,Mode >= 50%,3,True,0044,Mostajabi (S3),32.36,4.53
+6,3,3,50.0,Mode >= 60%,4,False,0044,Mostajabi (S3),10.31,1.09
+6,3,3,50.0,Mode > 60%,4,False,0044,Mostajabi (S3),10.31,1.09
+6,3,3,50.0,Mode >= 70%,5,False,0044,Mostajabi (S3),2.7,0.25
+6,3,3,50.0,Mode >= 80%,5,False,0044,Mostajabi (S3),2.7,0.25
+6,3,3,50.0,Mode >= 50%,3,True,0045,Kullar,66.15,4.75
+6,3,3,50.0,Mode >= 60%,4,False,0045,Kullar,12.2,-0.66
+6,3,3,50.0,Mode > 60%,4,False,0045,Kullar,12.2,-0.66
+6,3,3,50.0,Mode >= 70%,5,False,0045,Kullar,2.99,-0.06
+6,3,3,50.0,Mode >= 80%,5,False,0045,Kullar,2.99,-0.06
+6,3,3,50.0,Mode >= 50%,3,True,0058,Naragon-Gainey,85.01,10.36
+6,3,3,50.0,Mode >= 60%,4,False,0058,Naragon-Gainey,28.97,1.06
+6,3,3,50.0,Mode > 60%,4,False,0058,Naragon-Gainey,28.97,1.06
+6,3,3,50.0,Mode >= 70%,5,False,0058,Naragon-Gainey,10.51,0.74
+6,3,3,50.0,Mode >= 80%,5,False,0058,Naragon-Gainey,10.51,0.74
+6,3,3,50.0,Mode >= 50%,3,True,0062,Neubauer,54.85,2.13
+6,3,3,50.0,Mode >= 60%,4,False,0062,Neubauer,7.61,-0.86
+6,3,3,50.0,Mode > 60%,4,False,0062,Neubauer,7.61,-0.86
+6,3,3,50.0,Mode >= 70%,5,False,0062,Neubauer,1.97,-0.28
+6,3,3,50.0,Mode >= 80%,5,False,0062,Neubauer,1.97,-0.28
+6,3,3,50.0,Mode >= 50%,3,True,0064,Wright,95.97,12.58
+6,3,3,50.0,Mode >= 60%,4,False,0064,Wright,59.22,1.65
+6,3,3,50.0,Mode > 60%,4,False,0064,Wright,59.22,1.65
+6,3,3,50.0,Mode >= 70%,5,False,0064,Wright,34.98,1.26
+6,3,3,50.0,Mode >= 80%,5,False,0064,Wright,34.98,1.26
+6,3,3,50.0,Mode >= 50%,3,True,0070,van Halem,15.28,2.26
+6,3,3,50.0,Mode >= 60%,4,False,0070,van Halem,0.35,0.03
+6,3,3,50.0,Mode > 60%,4,False,0070,van Halem,0.35,0.03
+6,3,3,50.0,Mode >= 70%,5,False,0070,van Halem,0.02,0.0
+6,3,3,50.0,Mode >= 80%,5,False,0070,van Halem,0.02,0.0
+6,4,2,66.7,Mode >= 50%,3,True,0003,Hawks,92.15,18.08
+6,4,2,66.7,Mode >= 60%,4,True,0003,Hawks,66.64,10.35
+6,4,2,66.7,Mode > 60%,4,True,0003,Hawks,66.64,10.35
+6,4,2,66.7,Mode >= 70%,5,False,0003,Hawks,30.61,3.15
+6,4,2,66.7,Mode >= 80%,5,False,0003,Hawks,30.61,3.15
+6,4,2,66.7,Mode >= 50%,3,True,0006,Rowland,25.19,4.04
+6,4,2,66.7,Mode >= 60%,4,True,0006,Rowland,11.18,1.88
+6,4,2,66.7,Mode > 60%,4,True,0006,Rowland,11.18,1.88
+6,4,2,66.7,Mode >= 70%,5,False,0006,Rowland,1.01,0.15
+6,4,2,66.7,Mode >= 80%,5,False,0006,Rowland,1.01,0.15
+6,4,2,66.7,Mode >= 50%,3,True,0034,Reeves,10.9,1.72
+6,4,2,66.7,Mode >= 60%,4,True,0034,Reeves,3.66,0.54
+6,4,2,66.7,Mode > 60%,4,True,0034,Reeves,3.66,0.54
+6,4,2,66.7,Mode >= 70%,5,False,0034,Reeves,1.11,0.04
+6,4,2,66.7,Mode >= 80%,5,False,0034,Reeves,1.11,0.04
+6,4,2,66.7,Mode >= 50%,3,True,0037,Fisher,10.5,1.13
+6,4,2,66.7,Mode >= 60%,4,True,0037,Fisher,3.8,0.39
+6,4,2,66.7,Mode > 60%,4,True,0037,Fisher,3.8,0.39
+6,4,2,66.7,Mode >= 70%,5,False,0037,Fisher,1.15,-0.04
+6,4,2,66.7,Mode >= 80%,5,False,0037,Fisher,1.15,-0.04
+6,4,2,66.7,Mode >= 50%,3,True,0042,Mostajabi (S1),48.12,7.3
+6,4,2,66.7,Mode >= 60%,4,True,0042,Mostajabi (S1),30.93,4.48
+6,4,2,66.7,Mode > 60%,4,True,0042,Mostajabi (S1),30.93,4.48
+6,4,2,66.7,Mode >= 70%,5,False,0042,Mostajabi (S1),7.14,0.81
+6,4,2,66.7,Mode >= 80%,5,False,0042,Mostajabi (S1),7.14,0.81
+6,4,2,66.7,Mode >= 50%,3,True,0043,Mostajabi (S2),33.67,5.48
+6,4,2,66.7,Mode >= 60%,4,True,0043,Mostajabi (S2),18.84,3.52
+6,4,2,66.7,Mode > 60%,4,True,0043,Mostajabi (S2),18.84,3.52
+6,4,2,66.7,Mode >= 70%,5,False,0043,Mostajabi (S2),3.62,0.56
+6,4,2,66.7,Mode >= 80%,5,False,0043,Mostajabi (S2),3.62,0.56
+6,4,2,66.7,Mode >= 50%,3,True,0044,Mostajabi (S3),38.75,6.48
+6,4,2,66.7,Mode >= 60%,4,True,0044,Mostajabi (S3),24.7,4.29
+6,4,2,66.7,Mode > 60%,4,True,0044,Mostajabi (S3),24.7,4.29
+6,4,2,66.7,Mode >= 70%,5,False,0044,Mostajabi (S3),6.65,0.97
+6,4,2,66.7,Mode >= 80%,5,False,0044,Mostajabi (S3),6.65,0.97
+6,4,2,66.7,Mode >= 50%,3,True,0045,Kullar,69.92,11.75
+6,4,2,66.7,Mode >= 60%,4,True,0045,Kullar,35.16,6.42
+6,4,2,66.7,Mode > 60%,4,True,0045,Kullar,35.16,6.42
+6,4,2,66.7,Mode >= 70%,5,False,0045,Kullar,3.41,0.18
+6,4,2,66.7,Mode >= 80%,5,False,0045,Kullar,3.41,0.18
+6,4,2,66.7,Mode >= 50%,3,True,0058,Naragon-Gainey,87.39,19.88
+6,4,2,66.7,Mode >= 60%,4,True,0058,Naragon-Gainey,52.6,10.12
+6,4,2,66.7,Mode > 60%,4,True,0058,Naragon-Gainey,52.6,10.12
+6,4,2,66.7,Mode >= 70%,5,False,0058,Naragon-Gainey,12.87,1.43
+6,4,2,66.7,Mode >= 80%,5,False,0058,Naragon-Gainey,12.87,1.43
+6,4,2,66.7,Mode >= 50%,3,True,0062,Neubauer,66.48,8.27
+6,4,2,66.7,Mode >= 60%,4,True,0062,Neubauer,24.26,2.96
+6,4,2,66.7,Mode > 60%,4,True,0062,Neubauer,24.26,2.96
+6,4,2,66.7,Mode >= 70%,5,False,0062,Neubauer,2.22,-0.15
+6,4,2,66.7,Mode >= 80%,5,False,0062,Neubauer,2.22,-0.15
+6,4,2,66.7,Mode >= 50%,3,True,0064,Wright,97.37,20.49
+6,4,2,66.7,Mode >= 60%,4,True,0064,Wright,83.7,11.53
+6,4,2,66.7,Mode > 60%,4,True,0064,Wright,83.7,11.53
+6,4,2,66.7,Mode >= 70%,5,False,0064,Wright,44.96,2.49
+6,4,2,66.7,Mode >= 80%,5,False,0064,Wright,44.96,2.49
+6,4,2,66.7,Mode >= 50%,3,True,0070,van Halem,25.16,3.9
+6,4,2,66.7,Mode >= 60%,4,True,0070,van Halem,11.15,1.79
+6,4,2,66.7,Mode > 60%,4,True,0070,van Halem,11.15,1.79
+6,4,2,66.7,Mode >= 70%,5,False,0070,van Halem,0.21,0.02
+6,4,2,66.7,Mode >= 80%,5,False,0070,van Halem,0.21,0.02
+8,3,5,37.5,Mode >= 50%,4,False,0003,Hawks,78.55,3.09
+8,3,5,37.5,Mode >= 60%,5,False,0003,Hawks,50.08,2.51
+8,3,5,37.5,Mode > 60%,5,False,0003,Hawks,50.08,2.51
+8,3,5,37.5,Mode >= 70%,6,False,0003,Hawks,30.51,1.95
+8,3,5,37.5,Mode >= 80%,7,False,0003,Hawks,18.55,1.6
+8,3,5,37.5,Mode >= 50%,4,False,0042,Mostajabi (S1),17.71,1.4
+8,3,5,37.5,Mode >= 60%,5,False,0042,Mostajabi (S1),8.61,0.6
+8,3,5,37.5,Mode > 60%,5,False,0042,Mostajabi (S1),8.61,0.6
+8,3,5,37.5,Mode >= 70%,6,False,0042,Mostajabi (S1),3.69,0.27
+8,3,5,37.5,Mode >= 80%,7,False,0042,Mostajabi (S1),1.15,0.08
+8,3,5,37.5,Mode >= 50%,4,False,0043,Mostajabi (S2),11.3,0.67
+8,3,5,37.5,Mode >= 60%,5,False,0043,Mostajabi (S2),5.36,0.29
+8,3,5,37.5,Mode > 60%,5,False,0043,Mostajabi (S2),5.36,0.29
+8,3,5,37.5,Mode >= 70%,6,False,0043,Mostajabi (S2),2.41,0.16
+8,3,5,37.5,Mode >= 80%,7,False,0043,Mostajabi (S2),0.97,0.1
+8,3,5,37.5,Mode >= 50%,4,False,0044,Mostajabi (S3),19.12,1.75
+8,3,5,37.5,Mode >= 60%,5,False,0044,Mostajabi (S3),9.01,0.56
+8,3,5,37.5,Mode > 60%,5,False,0044,Mostajabi (S3),9.01,0.56
+8,3,5,37.5,Mode >= 70%,6,False,0044,Mostajabi (S3),2.73,0.05
+8,3,5,37.5,Mode >= 80%,7,False,0044,Mostajabi (S3),1.15,0.06
+8,3,5,37.5,Mode >= 50%,4,False,0062,Neubauer,36.27,-2.03
+8,3,5,37.5,Mode >= 60%,5,False,0062,Neubauer,12.59,-1.29
+8,3,5,37.5,Mode > 60%,5,False,0062,Neubauer,12.59,-1.29
+8,3,5,37.5,Mode >= 70%,6,False,0062,Neubauer,2.9,-0.49
+8,3,5,37.5,Mode >= 80%,7,False,0062,Neubauer,1.24,-0.21
+8,3,5,37.5,Mode >= 50%,4,False,0064,Wright,85.46,1.92
+8,3,5,37.5,Mode >= 60%,5,False,0064,Wright,60.31,1.34
+8,3,5,37.5,Mode > 60%,5,False,0064,Wright,60.31,1.34
+8,3,5,37.5,Mode >= 70%,6,False,0064,Wright,37.96,0.97
+8,3,5,37.5,Mode >= 80%,7,False,0064,Wright,24.08,0.84
+8,3,5,37.5,Mode >= 50%,4,False,0070,van Halem,3.38,0.44
+8,3,5,37.5,Mode >= 60%,5,False,0070,van Halem,1.01,0.15
+8,3,5,37.5,Mode > 60%,5,False,0070,van Halem,1.01,0.15
+8,3,5,37.5,Mode >= 70%,6,False,0070,van Halem,0.01,0.0
+8,3,5,37.5,Mode >= 80%,7,False,0070,van Halem,0.0,0.0
+8,4,4,50.0,Mode >= 50%,4,True,0003,Hawks,83.99,11.15
+8,4,4,50.0,Mode >= 60%,5,False,0003,Hawks,48.95,3.2
+8,4,4,50.0,Mode > 60%,5,False,0003,Hawks,48.95,3.2
+8,4,4,50.0,Mode >= 70%,6,False,0003,Hawks,32.09,2.57
+8,4,4,50.0,Mode >= 80%,7,False,0003,Hawks,19.69,1.91
+8,4,4,50.0,Mode >= 50%,4,True,0006,Rowland,13.07,1.92
+8,4,4,50.0,Mode >= 60%,5,False,0006,Rowland,2.14,0.27
+8,4,4,50.0,Mode > 60%,5,False,0006,Rowland,2.14,0.27
+8,4,4,50.0,Mode >= 70%,6,False,0006,Rowland,0.16,0.01
+8,4,4,50.0,Mode >= 80%,7,False,0006,Rowland,0.02,0.0
+8,4,4,50.0,Mode >= 50%,4,True,0034,Reeves,7.74,0.96
+8,4,4,50.0,Mode >= 60%,5,False,0034,Reeves,3.21,0.32
+8,4,4,50.0,Mode > 60%,5,False,0034,Reeves,3.21,0.32
+8,4,4,50.0,Mode >= 70%,6,False,0034,Reeves,1.75,0.1
+8,4,4,50.0,Mode >= 80%,7,False,0034,Reeves,0.95,-0.0
+8,4,4,50.0,Mode >= 50%,4,True,0037,Fisher,7.22,0.44
+8,4,4,50.0,Mode >= 60%,5,False,0037,Fisher,2.54,-0.05
+8,4,4,50.0,Mode > 60%,5,False,0037,Fisher,2.54,-0.05
+8,4,4,50.0,Mode >= 70%,6,False,0037,Fisher,1.14,-0.1
+8,4,4,50.0,Mode >= 80%,7,False,0037,Fisher,0.76,-0.09
+8,4,4,50.0,Mode >= 50%,4,True,0042,Mostajabi (S1),34.74,4.63
+8,4,4,50.0,Mode >= 60%,5,False,0042,Mostajabi (S1),12.86,1.26
+8,4,4,50.0,Mode > 60%,5,False,0042,Mostajabi (S1),12.86,1.26
+8,4,4,50.0,Mode >= 70%,6,False,0042,Mostajabi (S1),5.45,0.52
+8,4,4,50.0,Mode >= 80%,7,False,0042,Mostajabi (S1),1.84,0.18
+8,4,4,50.0,Mode >= 50%,4,True,0043,Mostajabi (S2),22.24,3.33
+8,4,4,50.0,Mode >= 60%,5,False,0043,Mostajabi (S2),6.77,0.71
+8,4,4,50.0,Mode > 60%,5,False,0043,Mostajabi (S2),6.77,0.71
+8,4,4,50.0,Mode >= 70%,6,False,0043,Mostajabi (S2),2.86,0.35
+8,4,4,50.0,Mode >= 80%,7,False,0043,Mostajabi (S2),1.16,0.16
+8,4,4,50.0,Mode >= 50%,4,True,0044,Mostajabi (S3),29.25,4.26
+8,4,4,50.0,Mode >= 60%,5,False,0044,Mostajabi (S3),12.31,1.41
+8,4,4,50.0,Mode > 60%,5,False,0044,Mostajabi (S3),12.31,1.41
+8,4,4,50.0,Mode >= 70%,6,False,0044,Mostajabi (S3),4.52,0.47
+8,4,4,50.0,Mode >= 80%,7,False,0044,Mostajabi (S3),1.26,0.12
+8,4,4,50.0,Mode >= 50%,4,True,0045,Kullar,54.5,4.24
+8,4,4,50.0,Mode >= 60%,5,False,0045,Kullar,11.95,-0.55
+8,4,4,50.0,Mode > 60%,5,False,0045,Kullar,11.95,-0.55
+8,4,4,50.0,Mode >= 70%,6,False,0045,Kullar,4.0,-0.05
+8,4,4,50.0,Mode >= 80%,7,False,0045,Kullar,1.12,0.01
+8,4,4,50.0,Mode >= 50%,4,True,0058,Naragon-Gainey,77.28,9.54
+8,4,4,50.0,Mode >= 60%,5,False,0058,Naragon-Gainey,30.02,1.42
+8,4,4,50.0,Mode > 60%,5,False,0058,Naragon-Gainey,30.02,1.42
+8,4,4,50.0,Mode >= 70%,6,False,0058,Naragon-Gainey,13.6,0.98
+8,4,4,50.0,Mode >= 80%,7,False,0058,Naragon-Gainey,5.86,0.58
+8,4,4,50.0,Mode >= 50%,4,True,0062,Neubauer,39.4,1.25
+8,4,4,50.0,Mode >= 60%,5,False,0062,Neubauer,6.7,-0.75
+8,4,4,50.0,Mode > 60%,5,False,0062,Neubauer,6.7,-0.75
+8,4,4,50.0,Mode >= 70%,6,False,0062,Neubauer,2.31,-0.31
+8,4,4,50.0,Mode >= 80%,7,False,0062,Neubauer,1.11,-0.17
+8,4,4,50.0,Mode >= 50%,4,True,0064,Wright,93.79,12.34
+8,4,4,50.0,Mode >= 60%,5,False,0064,Wright,63.05,2.26
+8,4,4,50.0,Mode > 60%,5,False,0064,Wright,63.05,2.26
+8,4,4,50.0,Mode >= 70%,6,False,0064,Wright,43.05,1.76
+8,4,4,50.0,Mode >= 80%,7,False,0064,Wright,26.93,1.23
+8,4,4,50.0,Mode >= 50%,4,True,0070,van Halem,11.53,1.84
+8,4,4,50.0,Mode >= 60%,5,False,0070,van Halem,0.37,0.04
+8,4,4,50.0,Mode > 60%,5,False,0070,van Halem,0.37,0.04
+8,4,4,50.0,Mode >= 70%,6,False,0070,van Halem,0.04,0.0
+8,4,4,50.0,Mode >= 80%,7,False,0070,van Halem,0.0,0.0
+8,5,3,62.5,Mode >= 50%,4,True,0003,Hawks,86.68,15.74
+8,5,3,62.5,Mode >= 60%,5,True,0003,Hawks,64.74,9.84
+8,5,3,62.5,Mode > 60%,5,True,0003,Hawks,64.74,9.84
+8,5,3,62.5,Mode >= 70%,6,False,0003,Hawks,35.66,3.7
+8,5,3,62.5,Mode >= 80%,7,False,0003,Hawks,20.75,2.24
+8,5,3,62.5,Mode >= 50%,4,True,0034,Reeves,8.0,1.39
+8,5,3,62.5,Mode >= 60%,5,True,0034,Reeves,3.38,0.47
+8,5,3,62.5,Mode > 60%,5,True,0034,Reeves,3.38,0.47
+8,5,3,62.5,Mode >= 70%,6,False,0034,Reeves,1.44,0.06
+8,5,3,62.5,Mode >= 80%,7,False,0034,Reeves,0.76,-0.02
+8,5,3,62.5,Mode >= 50%,4,True,0037,Fisher,8.11,0.9
+8,5,3,62.5,Mode >= 60%,5,True,0037,Fisher,3.34,0.29
+8,5,3,62.5,Mode > 60%,5,True,0037,Fisher,3.34,0.29
+8,5,3,62.5,Mode >= 70%,6,False,0037,Fisher,1.24,-0.05
+8,5,3,62.5,Mode >= 80%,7,False,0037,Fisher,0.78,-0.08
+8,5,3,62.5,Mode >= 50%,4,True,0042,Mostajabi (S1),44.02,6.66
+8,5,3,62.5,Mode >= 60%,5,True,0042,Mostajabi (S1),29.39,4.2
+8,5,3,62.5,Mode > 60%,5,True,0042,Mostajabi (S1),29.39,4.2
+8,5,3,62.5,Mode >= 70%,6,False,0042,Mostajabi (S1),9.39,1.08
+8,5,3,62.5,Mode >= 80%,7,False,0042,Mostajabi (S1),3.15,0.35
+8,5,3,62.5,Mode >= 50%,4,True,0043,Mostajabi (S2),29.04,5.08
+8,5,3,62.5,Mode >= 60%,5,True,0043,Mostajabi (S2),17.05,3.19
+8,5,3,62.5,Mode > 60%,5,True,0043,Mostajabi (S2),17.05,3.19
+8,5,3,62.5,Mode >= 70%,6,False,0043,Mostajabi (S2),4.36,0.68
+8,5,3,62.5,Mode >= 80%,7,False,0043,Mostajabi (S2),1.55,0.25
+8,5,3,62.5,Mode >= 50%,4,True,0044,Mostajabi (S3),34.6,5.88
+8,5,3,62.5,Mode >= 60%,5,True,0044,Mostajabi (S3),23.59,4.04
+8,5,3,62.5,Mode > 60%,5,True,0044,Mostajabi (S3),23.59,4.04
+8,5,3,62.5,Mode >= 70%,6,False,0044,Mostajabi (S3),8.25,1.2
+8,5,3,62.5,Mode >= 80%,7,False,0044,Mostajabi (S3),2.24,0.3
+8,5,3,62.5,Mode >= 50%,4,True,0045,Kullar,58.31,9.49
+8,5,3,62.5,Mode >= 60%,5,True,0045,Kullar,32.27,5.81
+8,5,3,62.5,Mode > 60%,5,True,0045,Kullar,32.27,5.81
+8,5,3,62.5,Mode >= 70%,6,False,0045,Kullar,4.41,0.22
+8,5,3,62.5,Mode >= 80%,7,False,0045,Kullar,1.18,0.06
+8,5,3,62.5,Mode >= 50%,4,True,0062,Neubauer,53.68,6.75
+8,5,3,62.5,Mode >= 60%,5,True,0062,Neubauer,18.7,1.93
+8,5,3,62.5,Mode > 60%,5,True,0062,Neubauer,18.7,1.93
+8,5,3,62.5,Mode >= 70%,6,False,0062,Neubauer,2.54,-0.15
+8,5,3,62.5,Mode >= 80%,7,False,0062,Neubauer,1.09,-0.15
+8,5,3,62.5,Mode >= 50%,4,True,0064,Wright,95.88,18.86
+8,5,3,62.5,Mode >= 60%,5,True,0064,Wright,84.41,11.57
+8,5,3,62.5,Mode > 60%,5,True,0064,Wright,84.41,11.57
+8,5,3,62.5,Mode >= 70%,6,False,0064,Wright,52.73,3.03
+8,5,3,62.5,Mode >= 80%,7,False,0064,Wright,32.11,1.69
+8,5,3,62.5,Mode >= 50%,4,True,0070,van Halem,17.81,2.9
+8,5,3,62.5,Mode >= 60%,5,True,0070,van Halem,8.2,1.35
+8,5,3,62.5,Mode > 60%,5,True,0070,van Halem,8.2,1.35
+8,5,3,62.5,Mode >= 70%,6,False,0070,van Halem,0.22,0.03
+8,5,3,62.5,Mode >= 80%,7,False,0070,van Halem,0.01,0.0

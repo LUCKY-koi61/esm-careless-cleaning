@@ -1,0 +1,190 @@
+{
+  "n_reps": 1000,
+  "B_boot": 400,
+  "continuous_tail": {
+    "truth": {
+      "floor_pct": 6.45,
+      "ey": 21.342,
+      "delta": 16.238,
+      "pi_range_pct": 27.559,
+      "pi_sharp_pct": 29.686,
+      "gain_pp": 2.127
+    },
+    "by_n": {
+      "50": {
+        "n_reps": 1000,
+        "range_cov95": 0.947,
+        "range_wilson95": [
+          0.9313,
+          0.9593
+        ],
+        "range_width_pp": 10.67,
+        "range_bias_pp": -0.158,
+        "sharp_cov95": 0.949,
+        "sharp_wilson95": [
+          0.9336,
+          0.961
+        ],
+        "sharp_width_pp": 11.95,
+        "sharp_bias_pp": -0.135,
+        "sharp_lcb95_cov": 0.96,
+        "sharp_lcb95_wilson95": [
+          0.946,
+          0.9705
+        ],
+        "sharp_lcb975_cov": 0.98,
+        "sharp_lcb975_wilson95": [
+          0.9693,
+          0.987
+        ]
+      },
+      "100": {
+        "n_reps": 1000,
+        "range_cov95": 0.941,
+        "range_wilson95": [
+          0.9246,
+          0.954
+        ],
+        "range_width_pp": 7.6,
+        "range_bias_pp": -0.057,
+        "sharp_cov95": 0.947,
+        "sharp_wilson95": [
+          0.9313,
+          0.9593
+        ],
+        "sharp_width_pp": 8.5,
+        "sharp_bias_pp": -0.032,
+        "sharp_lcb95_cov": 0.951,
+        "sharp_lcb95_wilson95": [
+          0.9358,
+          0.9627
+        ],
+        "sharp_lcb975_cov": 0.978,
+        "sharp_lcb975_wilson95": [
+          0.9669,
+          0.9854
+        ]
+      },
+      "200": {
+        "n_reps": 1000,
+        "range_cov95": 0.947,
+        "range_wilson95": [
+          0.9313,
+          0.9593
+        ],
+        "range_width_pp": 5.41,
+        "range_bias_pp": 0.011,
+        "sharp_cov95": 0.946,
+        "sharp_wilson95": [
+          0.9302,
+          0.9584
+        ],
+        "sharp_width_pp": 6.04,
+        "sharp_bias_pp": 0.024,
+        "sharp_lcb95_cov": 0.955,
+        "sharp_lcb95_wilson95": [
+          0.9403,
+          0.9662
+        ],
+        "sharp_lcb975_cov": 0.971,
+        "sharp_lcb975_wilson95": [
+          0.9587,
+          0.9797
+        ]
+      }
+    }
+  },
+  "discrete_point_mass": {
+    "truth": {
+      "floor_pct": 20.04,
+      "ey": 23.984,
+      "delta": 16.782,
+      "pi_range_pct": 25.918,
+      "pi_sharp_pct": 28.546,
+      "gain_pp": 2.628
+    },
+    "by_n": {
+      "50": {
+        "n_reps": 1000,
+        "range_cov95": 0.942,
+        "range_wilson95": [
+          0.9258,
+          0.9549
+        ],
+        "range_width_pp": 3.35,
+        "range_bias_pp": -0.05,
+        "sharp_cov95": 0.931,
+        "sharp_wilson95": [
+          0.9136,
+          0.9451
+        ],
+        "sharp_width_pp": 3.8,
+        "sharp_bias_pp": -0.038,
+        "sharp_lcb95_cov": 0.943,
+        "sharp_lcb95_wilson95": [
+          0.9269,
+          0.9557
+        ],
+        "sharp_lcb975_cov": 0.967,
+        "sharp_lcb975_wilson95": [
+          0.954,
+          0.9764
+        ]
+      },
+      "100": {
+        "n_reps": 1000,
+        "range_cov95": 0.926,
+        "range_wilson95": [
+          0.9081,
+          0.9406
+        ],
+        "range_width_pp": 2.37,
+        "range_bias_pp": -0.035,
+        "sharp_cov95": 0.933,
+        "sharp_wilson95": [
+          0.9158,
+          0.9469
+        ],
+        "sharp_width_pp": 2.7,
+        "sharp_bias_pp": -0.028,
+        "sharp_lcb95_cov": 0.945,
+        "sharp_lcb95_wilson95": [
+          0.9291,
+          0.9575
+        ],
+        "sharp_lcb975_cov": 0.97,
+        "sharp_lcb975_wilson95": [
+          0.9575,
+          0.9789
+        ]
+      },
+      "200": {
+        "n_reps": 1000,
+        "range_cov95": 0.938,
+        "range_wilson95": [
+          0.9213,
+          0.9513
+        ],
+        "range_width_pp": 1.69,
+        "range_bias_pp": -0.021,
+        "sharp_cov95": 0.943,
+        "sharp_wilson95": [
+          0.9269,
+          0.9557
+        ],
+        "sharp_width_pp": 1.92,
+        "sharp_bias_pp": -0.012,
+        "sharp_lcb95_cov": 0.951,
+        "sharp_lcb95_wilson95": [
+          0.9358,
+          0.9627
+        ],
+        "sharp_lcb975_cov": 0.975,
+        "sharp_lcb975_wilson95": [
+          0.9634,
+          0.983
+        ]
+      }
+    }
+  }
+}

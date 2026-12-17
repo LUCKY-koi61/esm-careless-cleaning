@@ -4,11 +4,11 @@ import json, sys
 from pathlib import Path
 import numpy as np
 
-sys.path.insert(0, "/tmp/openesm_study")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from run_v3_simulations import simulate_cohort, eval_person_estimands
 from run_v8_mixed_emotion_sim import eval_mixed_constructs
 
-OUT = Path("/tmp/openesm_study/results_v8_1/v8_2_vas_sd05_sim.json")
+OUT = Path(__file__).resolve().parent.parent / "results"
 res = {k: [] for k in ["none", "all_sd05", "all_irv10", "uni_na0"]}
 for rep in range(120):
     rng = np.random.default_rng(np.random.SeedSequence([20261219, rep]))

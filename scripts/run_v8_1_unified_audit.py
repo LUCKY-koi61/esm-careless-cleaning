@@ -15,20 +15,20 @@ V8.1 Unified Data & Statistical Audit Pipeline (Single Source of Truth):
          AND between-pattern difference CI across the 5 cohorts with both estimates!
   4. All 23 real multi-valence datasets recomputed for Larsen et al. (2017) direct mixed-emotion constructs.
 """
-import json, sys, time
+import json, os, sys, time
 from pathlib import Path
 import numpy as np
 import pandas as pd
 import pyreadstat
 from scipy import optimize, stats
 
-sys.path.insert(0, "./tools")
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 import esm_careless_audit as eca
 
-DATA_OPENESM = Path("/tmp/openesm_study/data")
-DATA_OSF = Path("/tmp/openesm_study/osf_recovered")
-DATA_LOCAL = Path("./data_raw")
-OUT = Path("/tmp/openesm_study/results_v8_1")
+DATA_OPENESM = Path(os.environ.get("ESM_OPENESM_DIR", str(Path(__file__).resolve().parent.parent / "data_raw" / "openesm")))
+DATA_OSF = Path(os.environ.get("ESM_OSF_DIR", str(Path(__file__).resolve().parent.parent / "data_raw" / "osf")))
+DATA_LOCAL = Path(os.environ.get("ESM_LOCAL_DIR", str(Path(__file__).resolve().parent.parent / "data_raw" / "local")))
+OUT = Path(__file__).resolve().parent.parent / "results"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
@@ -133,7 +133,7 @@ def load_verified_23_multivalence():
         "0059": ("Blanke", 2020, ["nervous", "downhearted", "distressed"], ["happy", "relaxed", "content"], (0.0, 6.0), "Likert_7pt", "0–6 (7-pt)"),
     }
     # Verify selected_datasets.json item names match exactly for the 12 openESM TSVs
-    sel = {s["id"]: s for s in json.loads(Path("/tmp/openesm_study/selected_datasets.json").read_text())}
+    sel = {s["id"]: s for s in json.loads((Path(__file__).resolve().parent.parent / "config" / "selected_datasets.json").read_text())}
     sources = []
 
     for did, (auth, yr, na_c, pa_c, (lo, hi), stype, coding_note) in openesm_specs.items():
@@ -269,6 +269,7 @@ def compute_all_rules(na_arr, pa_arr, lo, hi):
     na_pct = 100.0 * na01.mean(axis=1)
     pa_pct = 100.0 * pa01.mean(axis=1)
     na_sd = na01.std(axis=1, ddof=1)
+    pa_sd = pa01.std(axis=1, ddof=1)
     all_sd = all01.std(axis=1, ddof=1)
 
     ar = np.round(all01, 4)
@@ -285,7 +286,7 @@ def compute_all_rules(na_arr, pa_arr, lo, hi):
     f_contra = (na_pct >= 75.0) & (pa_pct >= 75.0)
 
     return {
-        "na_pct": na_pct, "pa_pct": pa_pct, "is_floor": is_floor,
+        "na_pct": na_pct, "pa_pct": pa_pct, "pa_sd": pa_sd, "is_floor": is_floor,
         "uni_na_zero": f_uni_zero, "uni_na_irv15": f_uni_irv15,
         "all_zero": f_all_zero, "all_irv10": f_all_irv10,
         "mode60": f_mode60, "contra75": f_contra,
@@ -439,7 +440,7 @@ def main():
             ok_rt = np.isfinite(rt) & (rt > 0) & (rt < 3600)
             if ok_rt.sum() >= 200:
                 is_all0 = fl["all_zero"][ok_rt]
-                is_fl_only = fl["is_floor"][ok_rt] & (~is_all0)
+                is_fl_only = fl["is_floor"][ok_rt] & (fl["pa_sd"][ok_rt] > 1e-9)  # P0-1 strict primary definition
                 is_reg = (~fl["is_floor"][ok_rt]) & (~is_all0)
                 grp = np.where(is_all0, "all0", np.where(is_fl_only, "floor_only", np.where(is_reg, "regular", "other")))
                 df_rt = pd.DataFrame({"id": ids[ok_rt], "grp": grp, "rt": rt[ok_rt]})
@@ -550,7 +551,7 @@ def main():
     p_d5 = float(2.0 * (1.0 - stats.t.cdf(abs(t_d5), rt_diff5_reml["k"] - 1)))
 
     # 27-dataset selection audit
-    aud = pd.read_csv("/tmp/openesm_study/results_v5/openesm_27_selection_audit_v5.csv")
+    aud = pd.read_csv(str(Path(__file__).resolve().parent.parent / "results" / "openesm_27_selection_audit_v5.csv"))
     retained_ids = set(cdf["id"].astype(str).tolist())
     aud["id_str"] = aud["id"].astype(str).str.zfill(4)
     aud["v8_retained"] = aud["id_str"].isin(retained_ids)

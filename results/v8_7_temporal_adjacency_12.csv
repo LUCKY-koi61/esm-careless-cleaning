@@ -1,0 +1,8 @@
+id,author,n_paired,n_adj_prompts,wp_adj_na_diff_pp,wp_adj_na_se,wp_adj_pa_diff_pp,wp_adj_pa_se
+0003,Hawks,97,393,-3.64,0.61,2.07,1.19
+0006,Rowland,89,1401,-6.17,0.65,5.35,1.02
+0010,Geschwind,110,1107,-1.83,1.17,0.05,1.16
+0045,Kullar,76,790,-5.96,0.88,5.97,1.18
+0059,Blanke,47,418,-6.12,1.67,4.65,1.58
+0062,Neubauer,141,728,-5.71,0.69,6.75,0.97
+0063,van Woerkom,132,777,-3.29,0.53,1.76,0.82

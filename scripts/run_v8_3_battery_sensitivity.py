@@ -1,3 +1,4 @@
+import os
 #!/usr/bin/env python3
 """
 V8.3 Within-Dataset Battery-Composition Sensitivity Experiment:
@@ -14,10 +15,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-sys.path.insert(0, "/tmp/openesm_study")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from run_v8_1_unified_audit import load_verified_23_multivalence
 
-OUT = Path("/tmp/openesm_study/results_v8_3")
+OUT = Path(__file__).resolve().parent.parent / "results"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
@@ -138,8 +139,8 @@ def main():
 
     # Part B: Direct Within-RCT Battery-Composition Sensitivity (Geschwind 0010 & Rowland 0006)
     # B1. Geschwind (0010): post-treatment fixed 3-item NA outcome (worried, fearful, sad)
-    g_ts = pd.read_csv("/tmp/openesm_study/data/0010/0010_geschwind_ts.tsv", sep="\t")
-    g_st = pd.read_csv("/tmp/openesm_study/data/0010/0010_geschwind_static.tsv", sep="\t")
+    g_ts = pd.read_csv(str(Path(os.environ.get("ESM_OPENESM_DIR", str(Path(__file__).resolve().parent.parent / "data_raw" / "openesm"))) / "0010" / "0010_geschwind_ts.tsv"), sep="\t")
+    g_st = pd.read_csv(str(Path(os.environ.get("ESM_OPENESM_DIR", str(Path(__file__).resolve().parent.parent / "data_raw" / "openesm"))) / "0010" / "0010_geschwind_static.tsv"), sep="\t")
     g = g_ts.merge(g_st, on="id", how="left")
     gp = g[g["study_period"] == 1].dropna(subset=["worried", "fearful", "sad", "cheerful", "relaxed", "therapy"]).copy()
     g_na = (gp[["worried", "fearful", "sad"]].to_numpy(float) - 1.0) / 6.0
@@ -176,8 +177,8 @@ def main():
             })
 
     # B2. Rowland (0006): 40-day fixed 4-item NA outcome
-    r_ts = pd.read_csv("/tmp/openesm_study/data/0006/0006_rowland_ts.tsv", sep="\t")
-    r_st = pd.read_csv("/tmp/openesm_study/data/0006/0006_rowland_static.tsv", sep="\t")
+    r_ts = pd.read_csv(str(Path(os.environ.get("ESM_OPENESM_DIR", str(Path(__file__).resolve().parent.parent / "data_raw" / "openesm"))) / "0006" / "0006_rowland_ts.tsv"), sep="\t")
+    r_st = pd.read_csv(str(Path(os.environ.get("ESM_OPENESM_DIR", str(Path(__file__).resolve().parent.parent / "data_raw" / "openesm"))) / "0006" / "0006_rowland_static.tsv"), sep="\t")
     r = r_ts.merge(r_st, on="id", how="left")
     rp = r.dropna(subset=["angry", "anxious", "depressed", "sad", "excited", "happy", "relaxed", "satisfied", "group"]).copy()
     r_na = rp[["angry", "anxious", "depressed", "sad"]].to_numpy(float) / 100.0

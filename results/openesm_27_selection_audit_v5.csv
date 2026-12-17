@@ -1,0 +1,28 @@
+id,author,year,group,n_p,n_tp,n_days,n_beeps_day,n_na,n_pa,na_share,is_vas
+0071,Scharbert,2023,unretrieved_timeout,2855,140,28,5.0,3,3,0.5,0
+0057,Ryvkina,2023,unretrieved_timeout,2272,84,14,6.0,14,7,0.6666666666666666,0
+0044,Mostajabi,2024,retained,396,42,7,6.0,5,5,0.5,1
+0058,Gainey,2023,unretrieved_timeout,356,42,7,6.0,5,3,0.625,0
+0042,Mostajabi,2024,unretrieved_timeout,342,70,10,7.0,5,5,0.5,1
+0043,Mostajabi,2024,unretrieved_timeout,330,50,10,5.0,5,5,0.5,1
+0056,Ryvkina,2023,unretrieved_timeout,327,84,14,6.0,12,7,0.631578947368421,0
+0062,Neubauer,2024,excluded_small_n,322,84,14,6.0,5,5,0.5,0
+0064,Wright,2017,unretrieved_timeout,245,344,21,,17,9,0.6538461538461539,0
+0060,Beck,2022,unretrieved_timeout,199,109,43,4.0,7,8,0.4666666666666667,0
+0032,Grommisch,2020,unretrieved_timeout,179,189,21,9.0,3,3,0.5,1
+0063,van Woerkom,2022,unretrieved_timeout,173,50,5,10.0,4,5,0.4444444444444444,0
+0053,Stevens,2020,retained,133,42,7,6.0,3,3,0.5,1
+0010,Geschwind,2013,retained,130,200,20,10.0,3,3,0.5,0
+0006,Rowland,2020,retained,125,240,40,6.0,4,4,0.5,1
+0003,Hawks,2023,retained,122,30,10,3.0,9,5,0.6428571428571429,0
+0045,Kullar,2023,retained,105,70,14,5.0,5,4,0.5555555555555556,0
+0012,Dejonckheere,2019,retained,100,98,14,7.0,3,2,0.6,1
+0031,Koval,2013,unretrieved_timeout,100,70,7,10.0,3,2,0.6,1
+0011,Kuppens,2016,retained,95,70,7,10.0,4,2,0.6666666666666666,1
+0070,van Halem,2020,unretrieved_timeout,82,69,5,,11,8,0.5789473684210527,0
+0059,Blanke,2020,retained,70,54,9,6.0,3,3,0.5,0
+0037,Fisher,2019,unretrieved_timeout,52,128,34,4.0,9,4,0.6923076923076923,1
+0033,Fisher,2017,retained,40,212,55,4.0,8,3,0.7272727272727273,1
+0035,Soyster,2022,retained,33,129,15,8.0,3,4,0.42857142857142855,1
+0014,Habets,2020,retained,20,98,14,7.0,4,3,0.5714285714285714,0
+0034,Reeves,2020,retained,20,168,43,4.0,6,4,0.6,1

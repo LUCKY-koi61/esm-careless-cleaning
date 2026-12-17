@@ -1,0 +1,7 @@
+method,did_rs,se_rs,ci_lo_rs,ci_hi_rs,random_slope_ok,del_mbct_post_pct
+none,-7.654,2.169,-11.905,-3.402,True,0.0
+unipolar_na_zero,-6.523,1.954,-10.353,-2.694,True,46.5
+unipolar_na_irv15,-4.907,1.659,-8.159,-1.656,True,71.4
+unipolar_na_irv10,-4.907,1.659,-8.159,-1.656,True,71.4
+va_cr_no_contra,-7.903,2.229,-12.272,-3.534,True,6.5
+va_cr_hybrid,-7.797,2.201,-12.112,-3.483,True,7.5
