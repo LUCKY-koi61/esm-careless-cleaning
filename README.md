@@ -1,7 +1,5 @@
 # Experience sampling and careless-responding screens
 
-**When Screening for Careless Responding Improves One Estimate and Worsens Another in Experience Sampling**
-
 Use the [V9.4 reproduction package](./V9.4/) for the current analysis. The directory contains a downloadable archive with code, aggregate estimates, a worked example and a file manifest. The sensitivity analyses include 54 lower-rate settings and an expanded five-item comparison. Participant-level records remain with the original repositories.
 
 ## Earlier versions
@@ -10,9 +8,7 @@ The root-level scripts and the instructions below describe the earlier analyses.
 
 # ESM Careless-Responding Screening Audit & Reproduction Package
 
-Companion code, standalone sensitivity toolkit, saved intermediate outputs, and reproducible figure pipeline for:
-
-> **When Careless-Responding Screens Distort Psychological Estimates: The Roles of Item Composition and Estimands in Experience Sampling**
+Earlier releases include a sensitivity toolkit, saved intermediate results and scripts for reproducing the figures.
 
 ## Repository Structure
 

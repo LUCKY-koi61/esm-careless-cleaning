@@ -1,8 +1,6 @@
 #!/usr/bin/env python3
 """
-Unified Reproduction & Verification Entry Point for:
-  "When Careless-Responding Screens Distort Psychological Estimates:
-   The Roles of Item Composition and Estimands in Experience Sampling"
+Reproduction and verification for earlier versions of the experience sampling analyses.
 
 Modes:
   --mode audit (default; works completely offline in a clean directory without external raw data):
